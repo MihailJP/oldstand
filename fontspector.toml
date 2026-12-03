@@ -1,9 +1,4 @@
 [[overrides]]
-code = 'found-nested-components'
+code = 'invalid-config'
 status = 'WARN'
 reason = 'Postponed'
-
-[[overrides]]
-code = 'bad-subfamilyname'
-status = 'INFO'
-reason = 'False positive'
