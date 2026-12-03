@@ -1,8 +1,11 @@
 FONTLOG
-Old Standard font family
-========================
+Old Standard Plus font family
+=============================
 
-This file provides detailed information on the Old Standard family of
+Old Standard Plus is a fork from Old Standard font family with extended
+glyph repertoire.
+
+This file provides detailed information on the Old Standard Plus family of
 fonts. This information should be distributed along with the Old Standard
 fonts and any derivative works.
 
@@ -43,6 +46,45 @@ lettertype of the early 20th century.
 
 ChangeLog
 ---------
+2026 December 3 (MihailJP) Version 3.000
+
+    * This fork is now called "Old Standard Plus"
+
+    * Add Cyrillic letters of most modern languages including Kildin Sami
+      and Abkhazian
+
+    * Add U+02EE MODIFIER LETTER DOUBLE APOSTROPHE
+
+    * Adjust design of Bulgarian lowercase de
+
+    * Redesign italic U+0493 and U+0495
+
+    * Redesign U+04BB CYRILLIC SMALL LETTER SHHA
+
+    * Redesign U+04CF CYRILLIC SMALL LETTER PALOCHKA
+
+    * Swap references for accents
+
+    * Fix U+A66E CYRILLIC LETTER MULTIOCULAR O
+
+    * Fix inconsistency of bold U+A64B CYRILLIC SMALL LETTER MONOGRAPH UK
+
+    * Add missing hints
+
+    * Use Cyrillic variant of breve above zhe
+
+    * Redesign middle hook
+
+    * Fix Bottom anchor point of P and Er
+
+    * Update accent variant configuration
+
+    * Update anchors
+
+    * Set primary codepoint of dotlessj
+
+    * Remove unneeded glyphs
+
 2026 October 29 (MihailJP) Version 2.2 mod 4
 
     * Set WWS bit
