@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1300650174
-ModificationTime: 1795857727
+ModificationTime: 1796305432
 PfmFamily: 17
 TTFWeight: 700
 TTFWidth: 5
@@ -209473,9 +209473,9 @@ AnchorPoint: "Bottom" 334 0 basechar 0
 LayerCount: 3
 Fore
 Refer: 1567 -1 N 1 0 0 1 588 0 2
-Refer: 733 1240 N 1 0 0 1 0 0 3
+Refer: 321 399 N 1 0 0 1 0 0 2
 Layer: 2
-Refer: 733 1240 N 1 0 0 1 0 0 2
+Refer: 321 399 N 1 0 0 1 0 0 2
 Refer: 1567 -1 N 1 0 0 1 588 0 2
 Colour: ffff
 EndChar
@@ -209489,9 +209489,9 @@ AnchorPoint: "Bottom" 224 0 basechar 0
 LayerCount: 3
 Fore
 Refer: 421 776 N 1 0 0 1 476 0 2
-Refer: 734 1241 N 1 0 0 1 0 0 3
+Refer: 396 601 N 1 0 0 1 0 0 2
 Layer: 2
-Refer: 734 1241 N 1 0 0 1 0 0 2
+Refer: 396 601 N 1 0 0 1 0 0 2
 Refer: 421 776 N 1 0 0 1 476 0 2
 Colour: ffff
 EndChar
