@@ -1,4 +1,0 @@
-[[overrides]]
-code = 'invalid-config'
-status = 'WARN'
-reason = 'Postponed'
