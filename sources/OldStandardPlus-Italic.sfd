@@ -23,7 +23,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1300612368
-ModificationTime: 1796825757
+ModificationTime: 1797005886
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -312,7 +312,7 @@ ContextSub2: class "'ccmp' Capital and Composite Accents-1" 7 1 1 9
   Class: 168 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z AE Ccedilla Eth Oslash Thorn Aogonek Eogonek Hbar Iogonek OE Uogonek uni018F uni0190 uni01B7 Oogonek uni0224 uni0228
   Class: 236 a b c d e f g h i j k l m n o p q r s t u v w x y z ae ccedilla eth oslash thorn aogonek eogonek hbar kgreenlandic lslash eng oe tbar uogonek longs uni01BF uni01DD oogonek uni0225 uni0229 dotlessj uni0254 uni0259 uni025B uni0280 uni0292
   Class: 8 dotlessi
-  Class: 1021 afii10051 afii10053 afii10054 afii10055 afii10057 afii10058 afii10059 afii10060 afii10145 afii10017 afii10018 afii10019 afii10020 afii10021 afii10022 afii10024 afii10025 afii10026 afii10028 afii10029 afii10030 afii10031 afii10032 afii10033 afii10034 afii10035 afii10036 afii10037 afii10038 afii10039 afii10040 afii10041 afii10042 afii10043 afii10044 afii10045 afii10046 afii10047 afii10048 afii10049 uni0460 afii10146 uni0464 uni0466 uni0468 uni046A uni046C uni0470 afii10147 afii10148 uni047A uni048C uni048E afii10050 uni0492 uni0494 uni0496 uni0498 uni049A uni049C uni049E uni04A0 uni04A2 uni04A4 uni04A6 uni04A8 uni04AA uni04AC uni04AE uni04B0 uni04B2 uni04B4 uni04B6 uni04B8 uni04BA uni04BC uni04BE uni04C0 uni04C3 uni04C5 uni04C7 uni04C9 uni04CB uni04CD uni04D4 uni04D8 uni04E0 uni04E8 uni04F6 uni04FA uni04FC uni04FE uni0500 uni0510 uni0512 uni051A uni051C uni0520 uni0522 uni0524 uni0526 uni0528 uni052E uni1C89 uniA646 uniA64A uniA64C uniA650 uniA652 uniA654 uniA656 uniA658 uniA65A uniA65C uniA660 afii10017.csl
+  Class: 1035 afii10051 afii10053 afii10054 afii10055 afii10057 afii10058 afii10059 afii10060 afii10145 afii10017 afii10018 afii10019 afii10020 afii10021 afii10022 afii10024 afii10025 afii10026 afii10028 afii10029 afii10030 afii10031 afii10032 afii10033 afii10034 afii10035 afii10036 afii10037 afii10038 afii10039 afii10040 afii10041 afii10042 afii10043 afii10044 afii10045 afii10046 afii10047 afii10048 afii10049 uni0460 afii10146 uni0464 uni0466 uni0468 uni046A uni046C uni0470 afii10147 afii10148 uni047A uni048C uni048E afii10050 uni0492 uni0494 uni0496 uni0498 uni049A uni049C uni049E uni04A0 uni04A2 uni04A4 uni04A6 uni04A8 uni04AA uni04AC uni04AE uni04B0 uni04B2 uni04B4 uni04B6 uni04B8 uni04BA uni04BC uni04BE uni04C0 uni04C3 uni04C5 uni04C7 uni04C9 uni04CB uni04CD uni04D4 uni04D8 uni04E0 uni04E8 uni04F6 uni04FA uni04FC uni04FE uni0500 uni0510 uni0512 uni051A uni051C uni0520 uni0522 uni0524 uni0526 uni0528 uni052E uni1C89 uniA646 uniA64A uniA64C uniA650 uniA652 uniA654 uniA656 uniA658 uniA65A uniA65C uniA660 afii10017.csl afii10026.bgr
   Class: 1069 afii10065 afii10066 afii10067 afii10068 afii10069 afii10070 afii10072 afii10073 afii10074 afii10076 afii10077 afii10078 afii10079 afii10080 afii10081 afii10082 afii10083 afii10084 afii10085 afii10086 afii10087 afii10088 afii10089 afii10090 afii10091 afii10092 afii10093 afii10094 afii10095 afii10096 afii10097 afii10099 afii10101 afii10102 afii10106 afii10107 afii10108 afii10193 uni0461 afii10194 uni0465 uni0467 uni0469 uni046B uni046D uni0471 afii10195 afii10196 uni0479 uni047B uni0481 uni048D uni048F afii10098 uni0493 uni0495 uni0497 uni0499 uni049B uni049D uni049F uni04A1 uni04A3 uni04A5 uni04A7 uni04A9 uni04AB uni04AD uni04AF uni04B1 uni04B3 uni04B5 uni04B7 uni04B9 uni04BB uni04BD uni04BF uni04C4 uni04C6 uni04C8 uni04CA uni04CC uni04CE uni04CF uni04D5 afii10846 uni04E1 uni04E9 uni04F7 uni04FB uni04FD uni04FF uni0501 uni0511 uni0513 uni051B uni051D uni0521 uni0523 uni0525 uni0527 uni0529 uni052F uni1C8A uniA64B uniA64D uniA64F uniA651 uniA653 uniA655 uniA657 uniA659 uniA65B uniA65D uniA661 uniA669 uniA66B uniA66D afii10065.csl afii10066.low uniA64B.low
   Class: 134 gravecomb acutecomb circumflexcmb tildecomb macroncmb brevecmb uni0307 uni0308 uni030A uni030B uni030C uni030F uni0311 uni0327 uni0328
  3 0 0
@@ -1854,7 +1854,7 @@ Grid
 EndSplineSet
 TeXData: 1 0 510026 293601 146800 97867 478151 1048576 97867 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
 AnchorClass2: "Dotaccent" "'mark' Positioning for Dotaccent" "Enclosing" "'mark' Positioning for Enclosing Figures" "Top" "'mark' Positioning for Top Accents" "Bottom" "'mark' Positioning for Bottom Accents" "GreekTop" "'mark' Positioning for Greek Accents" "GreekTopSunken" "'mark' Lower Positioning for Greek Accents" "GreekCap" "'mark' Positioning for Greek Capital Accents" "TopMark" "'mkmk' Standard Mark to Mark Positioning" "GreekTopMark" "'mkmk' Greek Mark to Mark Positioning" "GreekTopMarkSunken" "'mkmk' Greek Lower Mark to Mark Positioning"
-BeginChars: 65659 1914
+BeginChars: 65645 1917
 
 StartChar: space
 Encoding: 32 32 0
@@ -79786,6 +79786,7 @@ Refer: 1564 -1 N 1 0 0 1 704 0 2
 Layer: 2
 Refer: 1564 -1 N 1 0 0 1 704 0 2
 Refer: 614 1048 N 1 0 0 1 0 0 2
+Substitution2: "'locl' Localized Forms for Bulgarian-1" uni040D.bgr
 Colour: ffff
 EndChar
 
@@ -81897,6 +81898,7 @@ SplineSet
  286 0 l 1,44,-1
  -10 0 l 1,0,-1
 EndSplineSet
+Substitution2: "'locl' Localized Forms for Bulgarian-1" afii10026.bgr
 EndChar
 
 StartChar: afii10027
@@ -81915,6 +81917,7 @@ Refer: 1595 -1 N 1 0 0 1 680 0 2
 Layer: 2
 Refer: 1595 -1 N 1 0 0 1 680 0 2
 Refer: 614 1048 N 1 0 0 1 0 0 2
+Substitution2: "'locl' Localized Forms for Bulgarian-1" afii10027.bgr
 Colour: ffff
 EndChar
 
@@ -191473,7 +191476,7 @@ EndSplineSet
 EndChar
 
 StartChar: acutecomb_uni0307.cap
-Encoding: 65588 -1 1579
+Encoding: 65575 -1 1579
 Width: 0
 VWidth: 959
 GlyphClass: 4
@@ -191564,7 +191567,7 @@ Ligature2: "Capital Composite Accents-1" acutecomb uni0307
 EndChar
 
 StartChar: tildecomb_acutecomb.cap
-Encoding: 65589 -1 1580
+Encoding: 65576 -1 1580
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -191705,7 +191708,7 @@ Ligature2: "Capital Composite Accents-1" tildecomb acutecomb
 EndChar
 
 StartChar: tildecomb_uni0308.cap
-Encoding: 65590 -1 1581
+Encoding: 65577 -1 1581
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -191915,7 +191918,7 @@ Ligature2: "Capital Composite Accents-1" tildecomb uni0308
 EndChar
 
 StartChar: macroncmb_gravecomb.cap
-Encoding: 65591 -1 1582
+Encoding: 65578 -1 1582
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -191991,7 +191994,7 @@ Ligature2: "Capital Composite Accents-1" macroncmb gravecomb
 EndChar
 
 StartChar: macroncmb_acutecomb.cap
-Encoding: 65592 -1 1583
+Encoding: 65579 -1 1583
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -192068,7 +192071,7 @@ Ligature2: "Capital Composite Accents-1" macroncmb acutecomb
 EndChar
 
 StartChar: macroncmb_brevecmb.cap
-Encoding: 65593 -1 1584
+Encoding: 65580 -1 1584
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -192142,7 +192145,7 @@ Ligature2: "Capital Composite Accents-1" macroncmb brevecmb
 EndChar
 
 StartChar: macroncmb_uni0308.cap
-Encoding: 65594 -1 1585
+Encoding: 65581 -1 1585
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -192253,7 +192256,7 @@ Ligature2: "Capital Composite Accents-1" macroncmb uni0308
 EndChar
 
 StartChar: brevecmb_gravecomb.cap
-Encoding: 65595 -1 1586
+Encoding: 65582 -1 1586
 Width: 0
 Flags: W
 HStem: 738 40<-220.491 -70.8918>
@@ -192324,7 +192327,7 @@ Ligature2: "Capital Composite Accents-1" brevecmb gravecomb
 EndChar
 
 StartChar: brevecmb_acutecomb.cap
-Encoding: 65596 -1 1587
+Encoding: 65583 -1 1587
 Width: 0
 Flags: W
 HStem: 738 40<-220.491 -70.8918>
@@ -192395,7 +192398,7 @@ Ligature2: "Capital Composite Accents-1" brevecmb acutecomb
 EndChar
 
 StartChar: uni0308_gravecomb.cap
-Encoding: 65597 -1 1588
+Encoding: 65584 -1 1588
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -192514,7 +192517,7 @@ Ligature2: "Capital Composite Accents-1" uni0308 gravecomb
 EndChar
 
 StartChar: uni0308_acutecomb.cap
-Encoding: 65598 -1 1589
+Encoding: 65585 -1 1589
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -192645,7 +192648,7 @@ Ligature2: "Capital Composite Accents-1" uni0308 acutecomb
 EndChar
 
 StartChar: uni030A_acutecomb.cap
-Encoding: 65599 -1 1590
+Encoding: 65586 -1 1590
 Width: 0
 VWidth: 1039
 Flags: W
@@ -192770,7 +192773,7 @@ Ligature2: "Capital Composite Accents-1" uni030A acutecomb
 EndChar
 
 StartChar: uni030C_uni0307.cap
-Encoding: 65600 -1 1591
+Encoding: 65587 -1 1591
 Width: 0
 VWidth: 959
 GlyphClass: 4
@@ -192864,7 +192867,7 @@ Ligature2: "Capital Composite Accents-1" uni030C uni0307
 EndChar
 
 StartChar: afii10017.csl
-Encoding: 65601 -1 1592
+Encoding: 65588 -1 1592
 Width: 738
 VWidth: 1039
 Flags: W
@@ -193277,7 +193280,7 @@ EndSplineSet
 EndChar
 
 StartChar: afii10065.csl
-Encoding: 65602 -1 1593
+Encoding: 65589 -1 1593
 Width: 520
 VWidth: 1039
 Flags: W
@@ -193579,7 +193582,7 @@ Position2: "Enclosed Cyrillic Letters-1" dx=292 dy=0 dh=608 dv=0
 EndChar
 
 StartChar: afii10194.csl
-Encoding: 65603 -1 1594
+Encoding: 65590 -1 1594
 Width: 488
 Flags: W
 HStem: -12 24<215.069 290.663> 267 24<285.379 352.851> 432 24<98.1094 217 291 396.21> 602 24<161 256.996>
@@ -194004,7 +194007,7 @@ Substitution2: "Low Variants for Accents-1" afii10194
 EndChar
 
 StartChar: brevecmb.cyrcap
-Encoding: 65604 -1 1595
+Encoding: 65591 -1 1595
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -194149,7 +194152,7 @@ EndSplineSet
 EndChar
 
 StartChar: brevecmb.cyr
-Encoding: 65605 -1 1596
+Encoding: 65592 -1 1596
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -194246,7 +194249,7 @@ EndSplineSet
 EndChar
 
 StartChar: zero.dnom
-Encoding: 65606 -1 1597
+Encoding: 65593 -1 1597
 Width: 380
 VWidth: 784
 Flags: W
@@ -194261,7 +194264,7 @@ Colour: ffff
 EndChar
 
 StartChar: one.dnom
-Encoding: 65607 -1 1598
+Encoding: 65594 -1 1598
 Width: 380
 VWidth: 767
 Flags: W
@@ -194277,7 +194280,7 @@ Colour: ffff
 EndChar
 
 StartChar: two.dnom
-Encoding: 65608 -1 1599
+Encoding: 65595 -1 1599
 Width: 380
 VWidth: 770
 Flags: W
@@ -194293,7 +194296,7 @@ Colour: ffff
 EndChar
 
 StartChar: three.dnom
-Encoding: 65609 -1 1600
+Encoding: 65596 -1 1600
 Width: 380
 VWidth: 767
 Flags: W
@@ -194308,7 +194311,7 @@ Colour: ffff
 EndChar
 
 StartChar: four.dnom
-Encoding: 65610 -1 1601
+Encoding: 65597 -1 1601
 Width: 380
 Flags: W
 HStem: 0 24<88 164.729 232.484 294> 112 26<70 186 258 350> 396 20<257.5 333>
@@ -194323,7 +194326,7 @@ Colour: ffff
 EndChar
 
 StartChar: five.dnom
-Encoding: 65611 -1 1602
+Encoding: 65598 -1 1602
 Width: 380
 VWidth: 784
 Flags: W
@@ -194339,7 +194342,7 @@ Colour: ffff
 EndChar
 
 StartChar: six.dnom
-Encoding: 65612 -1 1603
+Encoding: 65599 -1 1603
 Width: 380
 VWidth: 784
 Flags: W
@@ -194354,7 +194357,7 @@ Colour: ffff
 EndChar
 
 StartChar: seven.dnom
-Encoding: 65613 -1 1604
+Encoding: 65600 -1 1604
 Width: 380
 VWidth: 785
 Flags: W
@@ -194370,7 +194373,7 @@ Colour: ffff
 EndChar
 
 StartChar: eight.dnom
-Encoding: 65614 -1 1605
+Encoding: 65601 -1 1605
 Width: 380
 VWidth: 784
 Flags: W
@@ -194386,7 +194389,7 @@ Colour: ffff
 EndChar
 
 StartChar: nine.dnom
-Encoding: 65615 -1 1606
+Encoding: 65602 -1 1606
 Width: 380
 VWidth: 784
 Flags: W
@@ -194401,7 +194404,7 @@ Colour: ffff
 EndChar
 
 StartChar: iogonek.dotless
-Encoding: 65616 -1 1607
+Encoding: 65603 -1 1607
 Width: 334
 Flags: W
 HStem: -220 57<109.638 175.355> 426 30<142.051 193.962>
@@ -194669,7 +194672,7 @@ EndSplineSet
 EndChar
 
 StartChar: uni2215.frac
-Encoding: 65617 -1 1608
+Encoding: 65604 -1 1608
 Width: 86
 Flags: W
 HStem: -18 21<-162 -123.464> 682 20<265.464 304>
@@ -194683,7 +194686,7 @@ Colour: ffff
 EndChar
 
 StartChar: gravecomb.grek
-Encoding: 65618 -1 1609
+Encoding: 65605 -1 1609
 Width: 0
 VWidth: 959
 GlyphClass: 4
@@ -194703,7 +194706,7 @@ Colour: ffff
 EndChar
 
 StartChar: acutecomb.grek
-Encoding: 65619 -1 1610
+Encoding: 65606 -1 1610
 Width: 0
 VWidth: 959
 GlyphClass: 4
@@ -194723,7 +194726,7 @@ Colour: ffff
 EndChar
 
 StartChar: uni0313.grek
-Encoding: 65620 -1 1611
+Encoding: 65607 -1 1611
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -194741,7 +194744,7 @@ Colour: ffff
 EndChar
 
 StartChar: uni0314.grek
-Encoding: 65621 -1 1612
+Encoding: 65608 -1 1612
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -194760,7 +194763,7 @@ Colour: ffff
 EndChar
 
 StartChar: uni0308_gravecomb.grek
-Encoding: 65622 -1 1613
+Encoding: 65609 -1 1613
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -194779,7 +194782,7 @@ Colour: ffff
 EndChar
 
 StartChar: uni0308_uni0342.grek
-Encoding: 65623 -1 1614
+Encoding: 65610 -1 1614
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -194798,7 +194801,7 @@ Colour: ffff
 EndChar
 
 StartChar: uni0313_gravecomb.grek
-Encoding: 65624 -1 1615
+Encoding: 65611 -1 1615
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -194822,7 +194825,7 @@ Colour: ffff
 EndChar
 
 StartChar: uni0313_acutecomb.grek
-Encoding: 65625 -1 1616
+Encoding: 65612 -1 1616
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -194846,7 +194849,7 @@ Colour: ffff
 EndChar
 
 StartChar: uni0313_uni0342.grek
-Encoding: 65626 -1 1617
+Encoding: 65613 -1 1617
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -194868,7 +194871,7 @@ Colour: ffff
 EndChar
 
 StartChar: uni0314_gravecomb.grek
-Encoding: 65627 -1 1618
+Encoding: 65614 -1 1618
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -194892,7 +194895,7 @@ Colour: ffff
 EndChar
 
 StartChar: uni0314_acutecomb.grek
-Encoding: 65628 -1 1619
+Encoding: 65615 -1 1619
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -194916,7 +194919,7 @@ Colour: ffff
 EndChar
 
 StartChar: uni0314_uni0342.grek
-Encoding: 65629 -1 1620
+Encoding: 65616 -1 1620
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -194938,7 +194941,7 @@ Colour: ffff
 EndChar
 
 StartChar: uni0308.i
-Encoding: 65631 -1 1621
+Encoding: 65617 -1 1621
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -195026,7 +195029,7 @@ EndSplineSet
 EndChar
 
 StartChar: uni0308_gravecomb.i
-Encoding: 65632 -1 1622
+Encoding: 65618 -1 1622
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -195045,7 +195048,7 @@ Colour: ffff
 EndChar
 
 StartChar: uni0308_acutecomb.i
-Encoding: 65633 -1 1623
+Encoding: 65619 -1 1623
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -195065,7 +195068,7 @@ Colour: ffff
 EndChar
 
 StartChar: uni0342.iota
-Encoding: 65634 -1 1624
+Encoding: 65620 -1 1624
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -195179,7 +195182,7 @@ EndSplineSet
 EndChar
 
 StartChar: uni0313_uni0342.iota
-Encoding: 65638 -1 1625
+Encoding: 65621 -1 1625
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -195381,7 +195384,7 @@ Ligature2: "Greek Composite Accents for Iota-1" uni0313 uni0342
 EndChar
 
 StartChar: uni0314_uni0342.iota
-Encoding: 65639 -1 1626
+Encoding: 65622 -1 1626
 Width: 0
 GlyphClass: 4
 Flags: W
@@ -195571,7 +195574,7 @@ Ligature2: "Greek Composite Accents for Iota-1" uni0314 uni0342
 EndChar
 
 StartChar: afii10066.low
-Encoding: 65640 -1 1627
+Encoding: 65623 -1 1627
 Width: 432
 Flags: W
 HStem: -12 24<141.591 224.994> 258 24<200.969 274.086> 424 32<245.984 404>
@@ -195889,7 +195892,7 @@ EndSplineSet
 EndChar
 
 StartChar: uniA64B.low
-Encoding: 65641 -1 1628
+Encoding: 65624 -1 1628
 Width: 502
 Flags: W
 HStem: -12 24<157.327 266.919> 224 24<231.321 316.538> 434 20G<183 216 405 431.5>
@@ -196131,7 +196134,7 @@ EndSplineSet
 EndChar
 
 StartChar: theta.mgrk
-Encoding: 65642 -1 1629
+Encoding: 65625 -1 1629
 Width: 486
 Flags: W
 HStem: -14 24<168.317 236.079> 382 28<179 413> 698 24<333.721 401.683>
@@ -196289,7 +196292,7 @@ EndSplineSet
 EndChar
 
 StartChar: kappa.mgrk
-Encoding: 65643 -1 1630
+Encoding: 65626 -1 1630
 Width: 566
 Flags: W
 HStem: -12 90<352.596 468.265> 0 21G<96 173.059> 400 56<390.104 495.5> 420 36<142.296 215>
@@ -196537,7 +196540,7 @@ EndSplineSet
 EndChar
 
 StartChar: rho.mgrk
-Encoding: 65644 -1 1631
+Encoding: 65627 -1 1631
 Width: 506
 VWidth: 959
 Flags: W
@@ -196673,7 +196676,7 @@ EndSplineSet
 EndChar
 
 StartChar: afii10100.locl
-Encoding: 65645 -1 1632
+Encoding: 65628 -1 1632
 Width: 388
 Flags: W
 HStem: -12 34<114.5 185.818> 416 28<88 164 231 397> 508 162
@@ -196691,7 +196694,7 @@ Colour: ffff
 EndChar
 
 StartChar: afii10021.bgr
-Encoding: 65646 -1 1633
+Encoding: 65629 -1 1633
 Width: 740
 VWidth: 1039
 Flags: MW
@@ -196959,7 +196962,7 @@ EndSplineSet
 EndChar
 
 StartChar: afii10024.bgr
-Encoding: 65647 -1 1634
+Encoding: 65630 -1 1634
 Width: 1098
 VWidth: 1039
 Flags: MW
@@ -197449,7 +197452,7 @@ EndSplineSet
 EndChar
 
 StartChar: afii10028.bgr
-Encoding: 65648 -1 1635
+Encoding: 65631 -1 1635
 Width: 756
 VWidth: 1039
 Flags: W
@@ -197467,7 +197470,7 @@ Colour: ffff
 EndChar
 
 StartChar: afii10029.bgr
-Encoding: 65649 -1 1636
+Encoding: 65632 -1 1636
 Width: 728
 VWidth: 1039
 Flags: W
@@ -197485,7 +197488,7 @@ Colour: ffff
 EndChar
 
 StartChar: afii10038.bgr
-Encoding: 65650 -1 1637
+Encoding: 65633 -1 1637
 Width: 840
 VWidth: 1039
 Flags: MW
@@ -197829,7 +197832,7 @@ EndSplineSet
 EndChar
 
 StartChar: afii10067.bgr
-Encoding: 65651 -1 1638
+Encoding: 65634 -1 1638
 Width: 496
 Flags: W
 HStem: -12 24<98.8369 186.726> 444 24<228.464 317.19> 488 55<210 368.724> 692 34<391.892 500.677>
@@ -198074,7 +198077,7 @@ Colour: ffff
 EndChar
 
 StartChar: afii10072.bgr
-Encoding: 65652 -1 1640
+Encoding: 65635 -1 1640
 Width: 773
 Flags: MW
 HStem: -12 35<50.2651 102.339 588.984 635.844> 0 21G<307 378.664> 226 24<296.638 369 443 531.887> 416 40<242.902 290.975 625.254 687> 688 24<392 489.001>
@@ -198655,7 +198658,7 @@ EndSplineSet
 EndChar
 
 StartChar: afii10073.bgr
-Encoding: 65653 -1 1641
+Encoding: 65636 -1 1641
 Width: 464
 Flags: W
 HStem: -238 24<40.7284 156.558> -132 104<16.2812 77.8081> 142 28<104 237.553> 432 24<193.813 286.55>
@@ -198885,7 +198888,7 @@ EndSplineSet
 EndChar
 
 StartChar: afii10076.bgr
-Encoding: 65654 -1 1642
+Encoding: 65637 -1 1642
 Width: 490
 Flags: W
 HStem: -12 35<305.984 352.844> 0 21G<24 95.6637> 226 24<160 248.887> 416 40<342.254 404> 688 24<109 206.001>
@@ -198903,7 +198906,7 @@ Colour: ffff
 EndChar
 
 StartChar: afii10077.bgr
-Encoding: 65655 -1 1643
+Encoding: 65638 -1 1643
 Width: 501
 Flags: MW
 HStem: -12 34<304.5 375.818> -12 24<66.9749 126.831> 424 20G<350.281 430>
@@ -199262,7 +199265,7 @@ EndSplineSet
 EndChar
 
 StartChar: afii10086.bgr
-Encoding: 65656 -1 1644
+Encoding: 65639 -1 1644
 Width: 664
 Flags: MW
 HStem: -248 34<250.5 321.818> -12 24<154.949 248 323 380.495> 432 24<313.119 371 446 536.348> 688 24<339 436.001>
@@ -199624,7 +199627,7 @@ EndSplineSet
 EndChar
 
 StartChar: afii10096.bgr
-Encoding: 65657 -1 1645
+Encoding: 65640 -1 1645
 Width: 664
 Flags: MW
 HStem: -12 24<392.822 468.128> 0 21G<84 155.556> 216 24<216 295> 432 24<486.649 562.86> 688 24<169 266.001>
@@ -217127,7 +217130,7 @@ EndSplineSet
 EndChar
 
 StartChar: uni0268.dotless
-Encoding: 65658 -1 1833
+Encoding: 65641 -1 1833
 Width: 334
 Flags: MW
 HStem: -12 30<152.687 204.819> 214 28<66 129 222 286> 426 30<142.051 193.962>
@@ -241380,6 +241383,284 @@ SplineSet
  116 426 116 426 56 262 c 1,68,-1
  36 268 l 1,0,1
 EndSplineSet
+EndChar
+
+StartChar: afii10026.bgr
+Encoding: 65642 -1 1914
+Width: 790
+VWidth: 1039
+Flags: MW
+HStem: -18 21G<97 155.705> 0 32<429 526.609 615.829 689> 680 32<182 255.385 345.364 443 758.517 875>
+DStem2: 97 -18 186 163 0.262036 0.965058<197.997 693.915> 186 163 137 -18 0.683072 0.730352<0 638.058> 572 126 611 126 0.261878 0.965101<-57.8157 458.703>
+TtInstrs:
+SVTCA[y-axis]
+PUSHB_3
+ 0
+ 3
+ 0
+CALL
+PUSHB_1
+ 36
+SHP[rp1]
+PUSHB_3
+ 26
+ 3
+ 0
+CALL
+PUSHB_2
+ 25
+ 7
+MIRP[rp0,min,rnd,black]
+PUSHB_1
+ 28
+SHP[rp2]
+PUSHB_3
+ 6
+ 6
+ 0
+CALL
+PUSHB_1
+ 15
+SHP[rp1]
+PUSHB_2
+ 5
+ 7
+MIRP[rp0,min,rnd,black]
+PUSHB_2
+ 8
+ 17
+SHP[rp2]
+SHP[rp2]
+SVTCA[x-axis]
+PUSHB_1
+ 37
+MDAP[rnd]
+PUSHB_2
+ 38
+ 1
+CALL
+PUSHB_1
+ 54
+SMD
+PUSHW_2
+ 15812
+ -4293
+SPVFS
+PUSHB_1
+ 0
+MDAP[no-rnd]
+SFVTPV
+PUSHB_1
+ 1
+MDRP[grey]
+PUSHB_2
+ 14
+ 16
+MIRP[rp0,min,black]
+PUSHB_1
+ 13
+MDRP[grey]
+PUSHW_2
+ 11966
+ -11191
+SPVFS
+SFVTCA[x-axis]
+PUSHB_1
+ 15
+MDAP[no-rnd]
+PUSHB_2
+ 14
+ 13
+SFVTL[parallel]
+PUSHB_1
+ 14
+MDRP[grey]
+SFVTPV
+PUSHB_2
+ 35
+ 17
+MIRP[rp0,min,black]
+SFVTCA[x-axis]
+PUSHB_1
+ 36
+MDRP[grey]
+PUSHW_2
+ 15812
+ -4291
+SPVFS
+SFVTPV
+PUSHB_1
+ 33
+SRP0
+PUSHB_1
+ 34
+MDRP[grey]
+PUSHB_2
+ 21
+ 10
+MIRP[rp0,min,black]
+PUSHB_1
+ 20
+MDRP[grey]
+SVTCA[y-axis]
+PUSHB_8
+ 1
+ 13
+ 14
+ 20
+ 21
+ 33
+ 34
+ 35
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+SVTCA[x-axis]
+NPUSHB
+ 11
+ 0
+ 1
+ 13
+ 14
+ 15
+ 20
+ 21
+ 33
+ 34
+ 35
+ 36
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+PUSHB_1
+ 64
+SMD
+SVTCA[x-axis]
+SVTCA[y-axis]
+IUP[y]
+IUP[x]
+EndTTInstrs
+AnchorPoint: "Dotaccent" 558 782 basechar 0
+AnchorPoint: "Bottom" 303 0 basechar 0
+AnchorPoint: "Top" 554 762 basechar 0
+LayerCount: 3
+Fore
+SplineSet
+97 -18 m 25xa0
+ 261 586 l 18
+ 278 646 258 680 221 680 c 10
+ 173 680 l 25
+ 182 712 l 25
+ 452 712 l 25
+ 443 680 l 25
+ 395 680 l 18
+ 362 680 335 664 316 629 c 0
+ 309 617 304.532105002 602.856250182 300 586 c 2
+ 186 163 l 25
+ 702 712 l 1
+ 884 712 l 25
+ 875 680 l 25
+ 788 680 l 18
+ 770 680 759 672 754 653 c 10
+ 611 126 l 18
+ 597 76 606 32 651 32 c 10
+ 699 32 l 25
+ 689 0 l 25
+ 419 0 l 25
+ 429 32 l 25
+ 477 32 l 18x60
+ 515 32 539 53 555 83 c 0
+ 562 96 567.987543338 111.004293323 572 126 c 2
+ 691 569 l 17
+ 686 569 l 1
+ 137 -18 l 1
+ 97 -18 l 25xa0
+EndSplineSet
+Layer: 2
+SplineSet
+97 -18 m 25,0,-1
+ 261 586 l 2,1,2
+ 273 631 273 631 261.5 655.5 c 128,-1,3
+ 250 680 250 680 221 680 c 2,4,-1
+ 173 680 l 1,5,-1
+ 182 712 l 1,6,-1
+ 452 712 l 1,7,-1
+ 443 680 l 1,8,-1
+ 395 680 l 2,9,10
+ 344 680 344 680 316 629 c 0,11,12
+ 308 615 308 615 300 586 c 2,13,-1
+ 186 163 l 1,14,-1
+ 702 712 l 1,15,-1
+ 884 712 l 1,16,-1
+ 875 680 l 1,17,-1
+ 788 680 l 2,18,19
+ 761 680 761 680 754 653 c 2,20,-1
+ 611 126 l 2,21,22
+ 599 88 599 88 609 60 c 128,-1,23
+ 619 32 619 32 651 32 c 2,24,-1
+ 699 32 l 1,25,-1
+ 689 0 l 1,26,-1
+ 419 0 l 1,27,-1
+ 429 32 l 1,28,-1
+ 477 32 l 2,29,30
+ 528 32 528 32 555 83 c 0,31,32
+ 566 103 566 103 572 126 c 2,33,-1
+ 691 569 l 1,34,-1
+ 686 569 l 1,35,-1
+ 137 -18 l 1,36,-1
+ 97 -18 l 25,0,-1
+EndSplineSet
+EndChar
+
+StartChar: afii10027.bgr
+Encoding: 65643 -1 1915
+Width: 790
+VWidth: 1039
+Flags: W
+HStem: -18 21G<97 155.705> 0 32<429 526.609 615.829 689> 680 32<182 255.385 345.364 443 758.517 875> 742 30<468.304 638.07> 853 88<439.096 487.711>
+VStem: 372 63<800.665 888> 677 77<822.166 910.966>
+DStem2: 97 -18 186 163 0.262036 0.965058<197.997 693.915> 186 163 137 -18 0.683072 0.730352<0 638.058> 572 126 611 126 0.261878 0.965101<-57.8157 458.703>
+AnchorPoint: "Bottom" 303 0 basechar 0
+LayerCount: 3
+Fore
+Refer: 1595 -1 N 1 0 0 1 680 0 2
+Refer: 1914 -1 N 1 0 0 1 0 0 3
+Layer: 2
+Refer: 1595 -1 N 1 0 0 1 680 0 2
+Refer: 1914 -1 N 1 0 0 1 0 0 3
+Colour: ffff
+EndChar
+
+StartChar: uni040D.bgr
+Encoding: 65644 -1 1916
+Width: 790
+VWidth: 1039
+Flags: W
+HStem: -18 21G<97 155.705> 0 32<429 526.609 615.829 689> 680 32<182 255.385 345.364 443 758.517 875> 762 168
+VStem: 442 77<893 924.135>
+DStem2: 97 -18 186 163 0.262036 0.965058<197.997 693.915> 186 163 137 -18 0.683072 0.730352<0 638.058> 572 126 611 126 0.261878 0.965101<-57.8157 458.703>
+AnchorPoint: "Bottom" 303 0 basechar 0
+LayerCount: 3
+Fore
+Refer: 1564 -1 N 1 0 0 1 704 0 2
+Refer: 1914 -1 N 1 0 0 1 0 0 3
+Layer: 2
+Refer: 1564 -1 N 1 0 0 1 704 0 2
+Refer: 1914 -1 N 1 0 0 1 0 0 3
+Colour: ffff
 EndChar
 EndChars
 EndSplineFont
