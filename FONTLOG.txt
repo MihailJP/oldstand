@@ -46,6 +46,18 @@ lettertype of the early 20th century.
 
 ChangeLog
 ---------
+2026 December 13 (MihailJP) Version 3.100
+
+    * Add remaining glyphs in Cyrillic Supplement block
+
+    * Add U+A660 CYRILLIC CAPITAL LETTER REVERSED TSE and U+A661 CYRILLIC SMALL LETTER REVERSED TSE
+
+    * Add Bulgarian form of I
+
+    * Fix dot below of precomposed Vietnamese glyphs and add missing hints
+
+    * Update URL to OFL in the metadata
+
 2026 December 3 (MihailJP) Version 3.000
 
     * This fork is now called "Old Standard Plus"
