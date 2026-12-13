@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1300584531
-ModificationTime: 1797155617
+ModificationTime: 1797166885
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -938,8 +938,8 @@ ContextSub2: class "'ccmp' Capital and Composite Accents-1" 7 1 1 9
   Class: 173 A B C D E F G H I J K L M N O P Q R S T U V W X Y Z AE Ccedilla Eth Oslash Thorn Aogonek Eogonek Hbar Iogonek OE Tbar Uogonek uni018F uni0190 uni01B7 Oogonek uni0224 uni0228
   Class: 236 a b c d e f g h i j k l m n o p q r s t u v w x y z ae ccedilla eth oslash thorn aogonek eogonek hbar kgreenlandic lslash eng oe tbar uogonek longs uni01BF uni01DD oogonek uni0225 uni0229 dotlessj uni0254 uni0259 uni025B uni0280 uni0292
   Class: 8 dotlessi
-  Class: 1189 afii10051 afii10053 afii10054 afii10055 afii10057 afii10058 afii10059 afii10060 afii10145 afii10017 afii10018 afii10019 afii10020 afii10021 afii10022 afii10024 afii10025 afii10026 afii10028 afii10029 afii10030 afii10031 afii10032 afii10033 afii10034 afii10035 afii10036 afii10037 afii10038 afii10039 afii10040 afii10041 afii10042 afii10043 afii10044 afii10045 afii10046 afii10047 afii10048 afii10049 uni0460 afii10146 uni0464 uni0466 uni0468 uni046A uni046C uni0470 afii10147 afii10148 uni047A uni048C uni048E afii10050 uni0492 uni0494 uni0496 uni0498 uni049A uni049C uni049E uni04A0 uni04A2 uni04A4 uni04A6 uni04A8 uni04AA uni04AC uni04AE uni04B0 uni04B2 uni04B4 uni04B6 uni04B8 uni04BA uni04BC uni04BE uni04C0 uni04C3 uni04C5 uni04C7 uni04C9 uni04CB uni04CD uni04D4 uni04D8 uni04E0 uni04E8 uni04F6 uni04FA uni04FC uni04FE uni0500 uni0502 uni0504 uni0506 uni0508 uni050A uni050C uni050E uni0510 uni0512 uni0514 uni0516 uni0518 uni051A uni051C uni051E uni0520 uni0522 uni0524 uni0526 uni0528 uni052A uni052E uni1C89 uniA646 uniA64A uniA64C uniA650 uniA652 uniA654 uniA656 uniA658 uniA65A uniA65C uniA660 afii10053.csl afii10017.csl afii10022.csl afii10026.ss15 afii10031.ss15 afii10026.bgr
-  Class: 1237 afii10065 afii10066 afii10067 afii10068 afii10069 afii10070 afii10072 afii10073 afii10074 afii10076 afii10077 afii10078 afii10079 afii10080 afii10081 afii10082 afii10083 afii10084 afii10085 afii10086 afii10087 afii10088 afii10089 afii10090 afii10091 afii10092 afii10093 afii10094 afii10095 afii10096 afii10097 afii10099 afii10101 afii10102 afii10106 afii10107 afii10108 afii10193 uni0461 afii10194 uni0465 uni0467 uni0469 uni046B uni046D uni0471 afii10195 afii10196 uni0479 uni047B uni048D uni048F afii10098 uni0493 uni0495 uni0497 uni0499 uni049B uni049D uni049F uni04A1 uni04A3 uni04A5 uni04A7 uni04A9 uni04AB uni04AD uni04AF uni04B1 uni04B3 uni04B5 uni04B7 uni04B9 uni04BB uni04BD uni04BF uni04C2 uni04C4 uni04C6 uni04C8 uni04CA uni04CC uni04CE uni04CF uni04D5 afii10846 uni04E1 uni04E9 uni04F7 uni04FB uni04FD uni04FF uni0501 uni0503 uni0505 uni0507 uni0509 uni050B uni050D uni050F uni0511 uni0513 uni0515 uni0517 uni0519 uni051B uni051D uni051F uni0521 uni0523 uni0525 uni0527 uni0529 uni052B uni052F uni1C8A uniA64B uniA64D uniA64F uniA651 uniA653 uniA655 uniA657 uniA659 uniA65B uniA65D uniA661 uniA669 uniA66B uniA66D afii10065.csl afii10070.csl afii10101.csl afii10066.low afii10194.low uniA64B.low afii10074.ss15 afii10079.ss15
+  Class: 1197 afii10051 afii10053 afii10054 afii10055 afii10057 afii10058 afii10059 afii10060 afii10145 afii10017 afii10018 afii10019 afii10020 afii10021 afii10022 afii10024 afii10025 afii10026 afii10028 afii10029 afii10030 afii10031 afii10032 afii10033 afii10034 afii10035 afii10036 afii10037 afii10038 afii10039 afii10040 afii10041 afii10042 afii10043 afii10044 afii10045 afii10046 afii10047 afii10048 afii10049 uni0460 afii10146 uni0464 uni0466 uni0468 uni046A uni046C uni0470 afii10147 afii10148 uni047A uni048C uni048E afii10050 uni0492 uni0494 uni0496 uni0498 uni049A uni049C uni049E uni04A0 uni04A2 uni04A4 uni04A6 uni04A8 uni04AA uni04AC uni04AE uni04B0 uni04B2 uni04B4 uni04B6 uni04B8 uni04BA uni04BC uni04BE uni04C0 uni04C3 uni04C5 uni04C7 uni04C9 uni04CB uni04CD uni04D4 uni04D8 uni04E0 uni04E8 uni04F6 uni04FA uni04FC uni04FE uni0500 uni0502 uni0504 uni0506 uni0508 uni050A uni050C uni050E uni0510 uni0512 uni0514 uni0516 uni0518 uni051A uni051C uni051E uni0520 uni0522 uni0524 uni0526 uni0528 uni052A uni052C uni052E uni1C89 uniA646 uniA64A uniA64C uniA650 uniA652 uniA654 uniA656 uniA658 uniA65A uniA65C uniA660 afii10053.csl afii10017.csl afii10022.csl afii10026.ss15 afii10031.ss15 afii10026.bgr
+  Class: 1245 afii10065 afii10066 afii10067 afii10068 afii10069 afii10070 afii10072 afii10073 afii10074 afii10076 afii10077 afii10078 afii10079 afii10080 afii10081 afii10082 afii10083 afii10084 afii10085 afii10086 afii10087 afii10088 afii10089 afii10090 afii10091 afii10092 afii10093 afii10094 afii10095 afii10096 afii10097 afii10099 afii10101 afii10102 afii10106 afii10107 afii10108 afii10193 uni0461 afii10194 uni0465 uni0467 uni0469 uni046B uni046D uni0471 afii10195 afii10196 uni0479 uni047B uni048D uni048F afii10098 uni0493 uni0495 uni0497 uni0499 uni049B uni049D uni049F uni04A1 uni04A3 uni04A5 uni04A7 uni04A9 uni04AB uni04AD uni04AF uni04B1 uni04B3 uni04B5 uni04B7 uni04B9 uni04BB uni04BD uni04BF uni04C2 uni04C4 uni04C6 uni04C8 uni04CA uni04CC uni04CE uni04CF uni04D5 afii10846 uni04E1 uni04E9 uni04F7 uni04FB uni04FD uni04FF uni0501 uni0503 uni0505 uni0507 uni0509 uni050B uni050D uni050F uni0511 uni0513 uni0515 uni0517 uni0519 uni051B uni051D uni051F uni0521 uni0523 uni0525 uni0527 uni0529 uni052B uni052D uni052F uni1C8A uniA64B uniA64D uniA64F uniA651 uniA653 uniA655 uniA657 uniA659 uniA65B uniA65D uniA661 uniA669 uniA66B uniA66D afii10065.csl afii10070.csl afii10101.csl afii10066.low afii10194.low uniA64B.low afii10074.ss15 afii10079.ss15
   Class: 134 gravecomb acutecomb circumflexcmb tildecomb macroncmb brevecmb uni0307 uni0308 uni030A uni030B uni030C uni030F uni0311 uni0327 uni0328
  3 0 0
   ClsList: 1 6 6
@@ -1943,7 +1943,7 @@ Grid
  340 -46 l 1049
 EndSplineSet
 AnchorClass2: "Dotaccent" "'mark' Positioning for Dotaccent" "Enclosing" "'mark' Positioning for Enclosing Figures" "Top" "'mark' Positioning for Top Accents" "Bottom" "'mark' Positioning for Bottom Accents" "GreekTop" "'mark' Positioning for Greek Accents" "GreekTopSunken" "'mark' Lower Positioning for Greek Accents" "GreekCap" "'mark' Positioning for Greek Capital Accents" "TopMark" "'mkmk' Standard Mark to Mark Positioning" "GreekTopMark" "'mkmk' Greek Mark to Mark Positioning" "GreekTopMarkSunken" "'mkmk' Greek Lower Mark to Mark Positioning"
-BeginChars: 65670 2042
+BeginChars: 65670 2044
 
 StartChar: space
 Encoding: 32 32 0
@@ -245662,6 +245662,812 @@ SplineSet
  36 -126 36 -126 34 -141 c 2,116,-1
  32 -156 l 1,117,-1
  12 -156 l 1,15,-1
+EndSplineSet
+EndChar
+
+StartChar: uni052C
+Encoding: 1324 1324 2042
+Width: 774
+VWidth: 1039
+Flags: MW
+HStem: 0 32<223.959 527.391> 314 32<276.361 344 402 422.716> 680 32<38 135.517 230.483 328 430 527.517 622.357 720>
+VStem: 137 92<388.256 679.709> 529 92<32.4465 400 408.034 562 620 679.709>
+DStem2: 192 62 229 66 0.516975 0.856<-1.0451 294.292 355.949 602.221>
+TtInstrs:
+SVTCA[y-axis]
+PUSHB_3
+ 17
+ 3
+ 0
+CALL
+PUSHB_2
+ 60
+ 9
+MIRP[rp0,min,rnd,black]
+PUSHB_3
+ 41
+ 6
+ 0
+CALL
+PUSHB_1
+ 0
+SHP[rp1]
+PUSHB_2
+ 40
+ 9
+MIRP[rp0,min,rnd,black]
+PUSHB_3
+ 1
+ 43
+ 54
+SHP[rp2]
+SHP[rp2]
+SHP[rp2]
+PUSHB_5
+ 31
+ 49
+ 17
+ 41
+ 13
+CALL
+PUSHB_1
+ 50
+SHP[rp1]
+PUSHB_2
+ 31
+ 9
+MIRP[rp0,min,rnd,black]
+SVTCA[x-axis]
+PUSHB_1
+ 73
+MDAP[rnd]
+PUSHB_1
+ 24
+MDRP[rp0,rnd,white]
+PUSHB_1
+ 23
+MDRP[min,rnd,black]
+PUSHB_1
+ 23
+SRP0
+PUSHB_2
+ 36
+ 1
+CALL
+PUSHB_2
+ 47
+ 16
+MIRP[rp0,min,rnd,black]
+PUSHB_3
+ 47
+ 36
+ 10
+CALL
+PUSHB_4
+ 64
+ 47
+ 43
+ 9
+CALL
+PUSHB_3
+ 36
+ 47
+ 10
+CALL
+PUSHB_4
+ 64
+ 36
+ 40
+ 9
+CALL
+PUSHB_1
+ 47
+SRP0
+PUSHB_2
+ 69
+ 1
+CALL
+PUSHB_2
+ 51
+ 63
+SHP[rp2]
+SHP[rp2]
+PUSHB_2
+ 4
+ 16
+MIRP[rp0,min,rnd,black]
+PUSHB_3
+ 4
+ 69
+ 10
+CALL
+PUSHB_4
+ 64
+ 4
+ 1
+ 9
+CALL
+PUSHB_3
+ 69
+ 4
+ 10
+CALL
+PUSHB_4
+ 64
+ 69
+ 55
+ 9
+CALL
+PUSHB_1
+ 4
+SRP0
+PUSHB_2
+ 10
+ 1
+CALL
+PUSHB_1
+ 9
+MDRP[min,rnd,black]
+PUSHB_2
+ 74
+ 1
+CALL
+PUSHB_1
+ 54
+SMD
+PUSHW_2
+ 14025
+ -8470
+SPVFS
+SFVTCA[y-axis]
+PUSHB_1
+ 51
+MDAP[no-rnd]
+SFVTPV
+PUSHB_1
+ 30
+MDRP[grey]
+SFVTCA[y-axis]
+PUSHB_2
+ 69
+ 8
+MIRP[rp0,min,black]
+SFVTPV
+PUSHB_1
+ 57
+MDRP[grey]
+SFVTCA[x-axis]
+PUSHB_1
+ 30
+SRP0
+PUSHB_4
+ 31
+ 30
+ 51
+ 19
+CALL
+PUSHB_4
+ 50
+ 30
+ 51
+ 19
+CALL
+PUSHW_2
+ 14019
+ -8479
+SFVFS
+PUSHB_1
+ 57
+SRP0
+PUSHB_4
+ 67
+ 57
+ 69
+ 19
+CALL
+PUSHB_4
+ 70
+ 57
+ 69
+ 19
+CALL
+PUSHB_3
+ 67
+ 57
+ 69
+DUP
+ROLL
+DUP
+ROLL
+SWAP
+SPVTL[parallel]
+SFVTPV
+SRP1
+SRP2
+IP
+PUSHB_1
+ 70
+IP
+SVTCA[y-axis]
+PUSHB_6
+ 30
+ 51
+ 57
+ 67
+ 69
+ 70
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+SVTCA[x-axis]
+PUSHB_6
+ 30
+ 31
+ 50
+ 57
+ 67
+ 70
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+PUSHB_1
+ 64
+SMD
+SVTCA[x-axis]
+PUSHB_2
+ 36
+ 23
+SRP1
+SRP2
+PUSHB_1
+ 21
+IP
+PUSHB_2
+ 10
+ 4
+SRP1
+SRP2
+PUSHB_1
+ 12
+IP
+SVTCA[y-axis]
+PUSHB_2
+ 60
+ 17
+SRP1
+SRP2
+PUSHB_4
+ 7
+ 8
+ 25
+ 26
+DEPTH
+SLOOP
+IP
+PUSHB_2
+ 40
+ 49
+SRP1
+SRP2
+PUSHB_2
+ 36
+ 64
+IP
+IP
+IUP[y]
+IUP[x]
+EndTTInstrs
+AnchorPoint: "Dotaccent" 379 782 basechar 0
+AnchorPoint: "Top" 379 762 basechar 0
+AnchorPoint: "Bottom" 415 0 basechar 0
+LayerCount: 3
+Fore
+SplineSet
+720 712 m 1
+ 720 680 l 1
+ 648 680 l 2
+ 629 680 621 672 621 653 c 2
+ 621 72 l 2
+ 621 34 640 18 675 18 c 2
+ 742 18 l 1
+ 742 -200 l 1
+ 717 -200 l 1
+ 717 -200 716 -92 667 -37 c 0
+ 648 -17 614 0 575 0 c 2
+ 238 0 l 2
+ 200 0 166 -17 147 -37 c 0
+ 98 -92 97 -200 97 -200 c 1
+ 72 -200 l 1
+ 72 18 l 1
+ 126 18 l 2
+ 165 18 176 36 192 62 c 2
+ 344 314 l 1
+ 343 314 l 2
+ 247 314 137 355 137 457 c 2
+ 137 653 l 2
+ 137 672 128 680 110 680 c 2
+ 38 680 l 1
+ 38 712 l 1
+ 328 712 l 1
+ 328 680 l 1
+ 256 680 l 2
+ 238 680 229 672 229 653 c 2
+ 229 446 l 2
+ 229 363 294 346 357 346 c 2
+ 364 346 l 1
+ 529 620 l 1
+ 529 653 l 2
+ 529 672 520 680 502 680 c 2
+ 430 680 l 1
+ 430 712 l 1
+ 720 712 l 1
+229 66 m 2
+ 218 48 222 32 254 32 c 2
+ 502 32 l 2
+ 519 32 529 41 529 59 c 2
+ 529 400 l 1
+ 507 370 446 330 381 318 c 1
+ 229 66 l 2
+529 432 m 1
+ 529 562 l 1
+ 402 351 l 1
+ 461 365 510 404 529 432 c 1
+EndSplineSet
+Layer: 2
+SplineSet
+720 712 m 1,0,-1
+ 720 680 l 1,1,-1
+ 648 680 l 2,2,3
+ 621 680 621 680 621 653 c 2,4,-1
+ 621 72 l 2,5,6
+ 621 18 621 18 675 18 c 2,7,-1
+ 742 18 l 1,8,-1
+ 742 -200 l 1,9,-1
+ 717 -200 l 1,10,11
+ 717 -188 717 -188 715.5 -168.5 c 128,-1,12
+ 714 -149 714 -149 701.5 -105 c 128,-1,13
+ 689 -61 689 -61 667 -37 c 0,14,15
+ 632 0 632 0 575 0 c 2,16,-1
+ 238 0 l 2,17,18
+ 182 0 182 0 147 -37 c 0,19,20
+ 125 -61 125 -61 112.5 -102 c 128,-1,21
+ 100 -143 100 -143 98.5 -171.5 c 2,22,-1
+ 97 -200 l 1,23,-1
+ 72 -200 l 1,24,-1
+ 72 18 l 1,25,-1
+ 126 18 l 2,26,27
+ 144 18 144 18 157 24.5 c 128,-1,28
+ 170 31 170 31 176 38.5 c 128,-1,29
+ 182 46 182 46 192 62 c 2,30,-1
+ 344 314 l 1,31,-1
+ 343 314 l 2,32,33
+ 292 314 292 314 247 328 c 128,-1,34
+ 202 342 202 342 169.5 375.5 c 128,-1,35
+ 137 409 137 409 137 457 c 2,36,-1
+ 137 653 l 2,37,38
+ 137 680 137 680 110 680 c 2,39,-1
+ 38 680 l 1,40,-1
+ 38 712 l 1,41,-1
+ 328 712 l 1,42,-1
+ 328 680 l 1,43,-1
+ 256 680 l 2,44,45
+ 229 680 229 680 229 653 c 2,46,-1
+ 229 446 l 2,47,48
+ 229 346 229 346 357 346 c 2,49,-1
+ 364 346 l 1,50,-1
+ 529 620 l 1,51,-1
+ 529 653 l 2,52,53
+ 529 680 529 680 502 680 c 2,54,-1
+ 430 680 l 1,55,-1
+ 430 712 l 1,56,-1
+ 720 712 l 1,0,-1
+229 66 m 1,57,58
+ 219 52 219 52 225 42 c 128,-1,59
+ 231 32 231 32 254 32 c 2,60,-1
+ 502 32 l 2,61,62
+ 529 32 529 32 529 59 c 2,63,-1
+ 529 400 l 1,64,65
+ 511 376 511 376 469 351 c 128,-1,66
+ 427 326 427 326 381 318 c 1,67,-1
+ 229 66 l 1,57,58
+529 432 m 1,68,-1
+ 529 562 l 1,69,-1
+ 402 351 l 1,70,71
+ 443 361 443 361 478 384.5 c 128,-1,72
+ 513 408 513 408 529 432 c 1,68,-1
+EndSplineSet
+EndChar
+
+StartChar: uni052D
+Encoding: 1325 1325 2043
+Width: 520
+Flags: MW
+HStem: -156 21G<42 62 490 510> 0 20<154.391 340.232> 190 24<185.032 208 258 284.179> 432 24<24 86.8125 161.188 224 282 344.812 419.188 482>
+VStem: 88 72<232.438 432> 346 72<24.2539 231 235.789 340 384 432>
+DStem2: 113 56 165 85 0.57912 0.815242<9.97148 164.259 186.815 197.763 215.226 366.464>
+TtInstrs:
+SVTCA[y-axis]
+PUSHB_3
+ 15
+ 3
+ 0
+CALL
+PUSHB_1
+ 24
+MDRP[min,rnd,black]
+PUSHB_2
+ 7
+ 53
+SHP[rp2]
+SHP[rp2]
+PUSHB_3
+ 22
+ 2
+ 0
+CALL
+PUSHB_1
+ 9
+SHP[rp1]
+PUSHB_3
+ 35
+ 4
+ 0
+CALL
+PUSHB_1
+ 0
+SHP[rp1]
+PUSHB_2
+ 34
+ 7
+MIRP[rp0,min,rnd,black]
+PUSHB_3
+ 1
+ 37
+ 48
+SHP[rp2]
+SHP[rp2]
+SHP[rp2]
+PUSHB_5
+ 27
+ 44
+ 15
+ 35
+ 13
+CALL
+PUSHB_1
+ 65
+SHP[rp1]
+PUSHB_2
+ 27
+ 7
+MIRP[rp0,min,rnd,black]
+PUSHB_1
+ 60
+SHP[rp2]
+SVTCA[x-axis]
+PUSHB_1
+ 67
+MDAP[rnd]
+PUSHB_1
+ 22
+MDRP[rp0,rnd,white]
+PUSHB_1
+ 21
+MDRP[min,rnd,black]
+PUSHB_1
+ 21
+SRP0
+PUSHB_2
+ 30
+ 1
+CALL
+PUSHB_2
+ 41
+ 12
+MIRP[rp0,min,rnd,black]
+PUSHB_3
+ 41
+ 30
+ 10
+CALL
+PUSHB_4
+ 64
+ 41
+ 37
+ 9
+CALL
+PUSHB_3
+ 30
+ 41
+ 10
+CALL
+PUSHB_4
+ 64
+ 30
+ 34
+ 9
+CALL
+PUSHB_1
+ 41
+SRP0
+PUSHB_2
+ 64
+ 1
+CALL
+PUSHB_2
+ 45
+ 56
+SHP[rp2]
+SHP[rp2]
+PUSHB_2
+ 4
+ 12
+MIRP[rp0,min,rnd,black]
+PUSHB_3
+ 4
+ 64
+ 10
+CALL
+PUSHB_4
+ 64
+ 4
+ 1
+ 9
+CALL
+PUSHB_3
+ 64
+ 4
+ 10
+CALL
+PUSHB_4
+ 64
+ 64
+ 49
+ 9
+CALL
+PUSHB_1
+ 4
+SRP0
+PUSHB_2
+ 10
+ 1
+CALL
+PUSHB_1
+ 9
+MDRP[min,rnd,black]
+PUSHB_2
+ 68
+ 1
+CALL
+PUSHB_1
+ 54
+SMD
+PUSHW_2
+ 13357
+ -9488
+SPVFS
+SFVTCA[y-axis]
+PUSHB_1
+ 45
+MDAP[no-rnd]
+SFVTPV
+PUSHB_1
+ 26
+MDRP[grey]
+SFVTCA[y-axis]
+PUSHB_2
+ 64
+ 7
+MIRP[rp0,min,black]
+SFVTPV
+PUSHB_1
+ 61
+MDRP[grey]
+SFVTCA[x-axis]
+PUSHB_1
+ 26
+SRP0
+PUSHB_4
+ 27
+ 26
+ 45
+ 19
+CALL
+PUSHB_4
+ 44
+ 26
+ 45
+ 19
+CALL
+PUSHB_1
+ 61
+SRP0
+PUSHB_4
+ 60
+ 61
+ 64
+ 19
+CALL
+PUSHB_4
+ 65
+ 61
+ 64
+ 19
+CALL
+SPVTCA[x-axis]
+SVTCA[y-axis]
+PUSHB_4
+ 26
+ 45
+ 61
+ 64
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+SVTCA[x-axis]
+PUSHB_6
+ 26
+ 27
+ 44
+ 60
+ 61
+ 65
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+PUSHB_1
+ 64
+SMD
+PUSHB_2
+ 41
+ 30
+SRP1
+SRP2
+PUSHB_1
+ 51
+IP
+SVTCA[y-axis]
+PUSHB_2
+ 24
+ 15
+SRP1
+SRP2
+PUSHB_1
+ 23
+IP
+PUSHB_2
+ 34
+ 44
+SRP1
+SRP2
+PUSHB_2
+ 30
+ 57
+IP
+IP
+IUP[y]
+IUP[x]
+EndTTInstrs
+AnchorPoint: "Top" 264 508 basechar 0
+AnchorPoint: "Dotaccent" 264 528 basechar 0
+AnchorPoint: "Bottom" 268 0 basechar 0
+LayerCount: 3
+Fore
+SplineSet
+482 456 m 1
+ 482 432 l 1
+ 440 432 l 2
+ 424 432 418 426 418 410 c 2
+ 418 56 l 2
+ 419 32 427 20 450 20 c 2
+ 504 20 l 1
+ 510 -156 l 1
+ 490 -156 l 1
+ 490 -156 484 -102 460 -54 c 0
+ 445 -25 420 0 373 0 c 2
+ 181 0 l 2
+ 128 0 107 -25 92 -54 c 0
+ 68 -102 62 -156 62 -156 c 1
+ 42 -156 l 1
+ 48 20 l 1
+ 72 20 l 2
+ 88 20 103 41 113 56 c 2
+ 208 190 l 1
+ 121 193 88 247 88 290 c 2
+ 88 410 l 2
+ 88 426 82 432 66 432 c 2
+ 24 432 l 1
+ 24 456 l 1
+ 224 456 l 1
+ 224 432 l 1
+ 182 432 l 2
+ 166 432 160 426 160 410 c 2
+ 160 278 l 2
+ 160 251 175 214 225 214 c 9
+ 346 384 l 1
+ 346 410 l 2
+ 346 426 340 432 324 432 c 2
+ 282 432 l 1
+ 282 456 l 1
+ 482 456 l 1
+149 42 m 0
+ 149 29 161 24 171 24 c 2
+ 324 24 l 2
+ 336 24 346 30 346 46 c 2
+ 346 231 l 1
+ 330 215 282 198 241 192 c 1
+ 165 85 l 2
+ 154 69 149 56 149 42 c 0
+346 249 m 1
+ 346 340 l 1
+ 258 217 l 1
+ 294 222 329 235 346 249 c 1
+EndSplineSet
+Layer: 2
+SplineSet
+482 456 m 1,0,-1
+ 482 432 l 1,1,-1
+ 440 432 l 2,2,3
+ 418 432 418 432 418 410 c 2,4,-1
+ 418 56 l 2,5,6
+ 420 20 420 20 450 20 c 2,7,-1
+ 504 20 l 1,8,-1
+ 510 -156 l 1,9,-1
+ 490 -156 l 1,10,11
+ 484 -102 484 -102 460 -54 c 0,12,13
+ 432 0 432 0 373 0 c 2,14,-1
+ 181 0 l 2,15,16
+ 120 0 120 0 92 -54 c 0,17,18
+ 81 -75 81 -75 73.5 -100.5 c 128,-1,19
+ 66 -126 66 -126 64 -141 c 2,20,-1
+ 62 -156 l 1,21,-1
+ 42 -156 l 1,22,-1
+ 48 20 l 1,23,-1
+ 72 20 l 2,24,25
+ 89 20 89 20 113 56 c 2,26,-1
+ 208 190 l 1,27,28
+ 148 192 148 192 118 222.5 c 128,-1,29
+ 88 253 88 253 88 290 c 2,30,-1
+ 88 410 l 2,31,32
+ 88 432 88 432 66 432 c 2,33,-1
+ 24 432 l 1,34,-1
+ 24 456 l 1,35,-1
+ 224 456 l 1,36,-1
+ 224 432 l 1,37,-1
+ 182 432 l 2,38,39
+ 160 432 160 432 160 410 c 2,40,-1
+ 160 278 l 2,41,42
+ 160 253 160 253 175.5 233.5 c 128,-1,43
+ 191 214 191 214 225 214 c 1,44,-1
+ 346 384 l 1,45,-1
+ 346 410 l 2,46,47
+ 346 432 346 432 324 432 c 2,48,-1
+ 282 432 l 1,49,-1
+ 282 456 l 1,50,-1
+ 482 456 l 1,0,-1
+149 42 m 0,51,52
+ 149 24 149 24 171 24 c 2,53,-1
+ 324 24 l 2,54,55
+ 346 24 346 24 346 46 c 2,56,-1
+ 346 231 l 1,57,58
+ 334 219 334 219 303 208 c 128,-1,59
+ 272 197 272 197 241 192 c 1,60,-1
+ 165 85 l 2,61,62
+ 149 62 149 62 149 42 c 0,51,52
+346 249 m 1,63,-1
+ 346 340 l 1,64,-1
+ 258 217 l 1,65,66
+ 317 225 317 225 346 249 c 1,63,-1
 EndSplineSet
 EndChar
 EndChars
