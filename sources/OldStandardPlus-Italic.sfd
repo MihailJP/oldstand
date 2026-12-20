@@ -23,7 +23,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1300612368
-ModificationTime: 1797748788
+ModificationTime: 1797751983
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -291,7 +291,7 @@ ChainSub2: class "'frac' Diagonal Fractions Contextual-1" 3 3 1 1
 EndFPST
 ContextSub2: class "'ccmp' Decompose Accented" 4 1 1 2
   Class: 29 i j iogonek uni0268 afii10103
-  Class: 421 Atilde Adieresis Aring Edieresis Idieresis Otilde Odieresis Udieresis atilde adieresis aring edieresis idieresis otilde odieresis udieresis ydieresis Amacron amacron Abreve abreve Emacron emacron Ebreve ebreve Itilde itilde Imacron imacron Ibreve ibreve Omacron omacron Obreve obreve Utilde utilde Umacron umacron Ubreve ubreve Uring uring Ydieresis uni01E2 uni01E3 uni01EC uni01ED afii10023 afii10056 afii10071 afii10104
+  Class: 629 Atilde Adieresis Aring Edieresis Idieresis Otilde Odieresis Udieresis atilde adieresis aring edieresis idieresis otilde odieresis udieresis ydieresis Amacron amacron Abreve abreve Emacron emacron Ebreve ebreve Itilde itilde Imacron imacron Ibreve ibreve Omacron omacron Obreve obreve Utilde utilde Umacron umacron Ubreve ubreve Uring uring Ydieresis uni01E2 uni01E3 uni01EC uni01ED afii10023 afii10056 afii10071 afii10104 uni04D2 uni04D3 uni04DA uni04DB uni04DC uni04DD uni04DE uni04DF uni04E2 uni04E3 uni04E4 uni04E5 uni04E6 uni04E7 uni04EA uni04EB uni04EC uni04ED uni04EE uni04EF uni04F0 uni04F1 uni04F4 uni04F5 uni04F8 uni04F9
   Class: 343 gravecomb acutecomb circumflexcmb tildecomb macroncmb brevecmb uni0307 uni0308 uni030A uni030B uni030C uni030F uni0311 uni0312 uni0313 uni0314 uni033E uni0351 uni0357 uni0363 uni0364 uni0365 uni0366 uni0367 uni0368 uni0369 uni036A uni036B uni036C uni036D uni036E uni036F uni0483 uni0485 uni0486 uni0486_gravecomb uni0486_acutecomb brevecmb.cyr
  2 0 0
   ClsList: 1 3
@@ -209476,6 +209476,7 @@ Refer: 1571 -1 N 1 0 0 1 693 0 2
 Layer: 2
 Refer: 1571 -1 N 1 0 0 1 693 0 2
 Refer: 33 65 N 1 0 0 1 0 0 2
+MultipleSubs2: "Decompose Accented-1" afii10017 uni0308
 Colour: ffff
 EndChar
 
@@ -209493,6 +209494,7 @@ Refer: 65 97 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 65 97 N 1 0 0 1 0 0 2
 Refer: 422 776 N 1 0 0 1 513 0 2
+MultipleSubs2: "Decompose Accented-1" afii10065 uni0308
 Colour: ffff
 EndChar
 
@@ -209580,6 +209582,7 @@ Refer: 612 1046 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 612 1046 N 1 0 0 1 0 0 2
 Refer: 1571 -1 N 1 0 0 1 779 0 2
+MultipleSubs2: "Decompose Accented-1" afii10024 uni0308
 Colour: ffff
 EndChar
 
@@ -209598,6 +209601,7 @@ Refer: 422 776 N 1 0 0 1 695 0 0
 Layer: 2
 Refer: 644 1078 N 1 0 0 1 0 0 1
 Refer: 422 776 N 1 0 0 1 695 0 0
+MultipleSubs2: "Decompose Accented-1" afii10072 uni0308
 Colour: ffff
 EndChar
 
@@ -209615,6 +209619,7 @@ Refer: 613 1047 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 613 1047 N 1 0 0 1 0 0 2
 Refer: 1571 -1 N 1 0 0 1 598 0 2
+MultipleSubs2: "Decompose Accented-1" afii10025 uni0308
 Colour: ffff
 EndChar
 
@@ -209632,6 +209637,7 @@ Refer: 422 776 N 1 0 0 1 484 0 0
 Layer: 2
 Refer: 645 1079 N 1 0 0 1 0 0 1
 Refer: 422 776 N 1 0 0 1 484 0 0
+MultipleSubs2: "Decompose Accented-1" afii10073 uni0308
 Colour: ffff
 EndChar
 
@@ -209650,6 +209656,7 @@ Refer: 614 1048 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 614 1048 N 1 0 0 1 0 0 2
 Refer: 1568 -1 N 1 0 0 1 677 0 2
+MultipleSubs2: "Decompose Accented-1" afii10026 macroncmb
 Colour: ffff
 EndChar
 
@@ -209668,6 +209675,7 @@ Refer: 85 117 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 85 117 N 1 0 0 1 0 0 2
 Refer: 418 772 N 1 0 0 1 581 0 2
+MultipleSubs2: "Decompose Accented-1" afii10074 macroncmb
 Colour: ffff
 EndChar
 
@@ -209686,6 +209694,7 @@ Refer: 614 1048 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 614 1048 N 1 0 0 1 0 0 2
 Refer: 1571 -1 N 1 0 0 1 677 0 2
+MultipleSubs2: "Decompose Accented-1" afii10026 uni0308
 Colour: ffff
 EndChar
 
@@ -209704,6 +209713,7 @@ Refer: 85 117 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 85 117 N 1 0 0 1 0 0 2
 Refer: 422 776 N 1 0 0 1 573 0 2
+MultipleSubs2: "Decompose Accented-1" afii10074 uni0308
 Colour: ffff
 EndChar
 
@@ -209721,6 +209731,7 @@ Refer: 47 79 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 47 79 N 1 0 0 1 0 0 2
 Refer: 1571 -1 N 1 0 0 1 622 0 2
+MultipleSubs2: "Decompose Accented-1" afii10032 uni0308
 Colour: ffff
 EndChar
 
@@ -209738,6 +209749,7 @@ Refer: 79 111 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 79 111 N 1 0 0 1 0 0 2
 Refer: 422 776 N 1 0 0 1 528 0 2
+MultipleSubs2: "Decompose Accented-1" afii10080 uni0308
 Colour: ffff
 EndChar
 
@@ -210043,6 +210055,7 @@ Refer: 625 1059 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 625 1059 N 1 0 0 1 0 0 2
 Refer: 1568 -1 N 1 0 0 1 677 0 2
+MultipleSubs2: "Decompose Accented-1" afii10037 macroncmb
 Colour: ffff
 EndChar
 
@@ -210061,6 +210074,7 @@ Refer: 89 121 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 89 121 N 1 0 0 1 0 0 2
 Refer: 418 772 N 1 0 0 1 571 0 2
+MultipleSubs2: "Decompose Accented-1" afii10085 macroncmb
 Colour: ffff
 EndChar
 
@@ -210079,6 +210093,7 @@ Refer: 625 1059 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 625 1059 N 1 0 0 1 0 0 2
 Refer: 1571 -1 N 1 0 0 1 677 0 2
+MultipleSubs2: "Decompose Accented-1" afii10037 uni0308
 Colour: ffff
 EndChar
 
@@ -210097,6 +210112,7 @@ Refer: 89 121 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 89 121 N 1 0 0 1 0 0 2
 Refer: 422 776 N 1 0 0 1 563 0 2
+MultipleSubs2: "Decompose Accented-1" afii10085 uni0308
 Colour: ffff
 EndChar
 
@@ -210151,6 +210167,7 @@ Refer: 629 1063 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 629 1063 N 1 0 0 1 0 0 2
 Refer: 1571 -1 N 1 0 0 1 623 0 2
+MultipleSubs2: "Decompose Accented-1" afii10041 uni0308
 Colour: ffff
 EndChar
 
@@ -210169,6 +210186,7 @@ Refer: 422 776 N 1 0 0 1 549 0 0
 Layer: 2
 Refer: 661 1095 N 1 0 0 1 0 0 1
 Refer: 422 776 N 1 0 0 1 549 0 0
+MultipleSubs2: "Decompose Accented-1" afii10089 uni0308
 Colour: ffff
 EndChar
 
@@ -210567,6 +210585,7 @@ Refer: 633 1067 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 633 1067 N 1 0 0 1 0 0 2
 Refer: 1571 -1 N 1 0 0 1 752 0 2
+MultipleSubs2: "Decompose Accented-1" afii10045 uni0308
 Colour: ffff
 EndChar
 
@@ -210585,6 +210604,7 @@ Refer: 422 776 N 1 0 0 1 608 0 0
 Layer: 2
 Refer: 665 1099 N 1 0 0 1 0 0 1
 Refer: 422 776 N 1 0 0 1 608 0 0
+MultipleSubs2: "Decompose Accented-1" afii10093 uni0308
 Colour: ffff
 EndChar
 
@@ -230043,6 +230063,7 @@ Refer: 322 399 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 322 399 N 1 0 0 1 0 0 2
 Refer: 1571 -1 N 1 0 0 1 616 0 2
+MultipleSubs2: "Decompose Accented-1" uni04D8 uni0308
 Colour: ffff
 EndChar
 
@@ -230059,6 +230080,7 @@ Refer: 397 601 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 397 601 N 1 0 0 1 0 0 2
 Refer: 422 776 N 1 0 0 1 471 0 2
+MultipleSubs2: "Decompose Accented-1" afii10846 uni0308
 Colour: ffff
 EndChar
 
@@ -230108,6 +230130,7 @@ Refer: 1696 1256 N 1 0 0 1 0 0 3
 Layer: 2
 Refer: 1696 1256 N 1 0 0 1 0 0 2
 Refer: 1571 -1 N 1 0 0 1 650 0 2
+MultipleSubs2: "Decompose Accented-1" uni04E8 uni0308
 Colour: ffff
 EndChar
 
@@ -230124,6 +230147,7 @@ Refer: 1697 1257 N 1 0 0 1 0 0 3
 Layer: 2
 Refer: 1697 1257 N 1 0 0 1 0 0 2
 Refer: 422 776 N 1 0 0 1 536 0 2
+MultipleSubs2: "Decompose Accented-1" uni04E9 uni0308
 Colour: ffff
 EndChar
 
@@ -230140,6 +230164,7 @@ Refer: 635 1069 N 1 0 0 1 0 0 3
 Layer: 2
 Refer: 635 1069 N 1 0 0 1 0 0 2
 Refer: 1571 -1 N 1 0 0 1 602 0 2
+MultipleSubs2: "Decompose Accented-1" afii10047 uni0308
 Colour: ffff
 EndChar
 
@@ -230156,6 +230181,7 @@ Refer: 667 1101 N 1 0 0 1 0 0 3
 Layer: 2
 Refer: 667 1101 N 1 0 0 1 0 0 2
 Refer: 422 776 N 1 0 0 1 494 0 2
+MultipleSubs2: "Decompose Accented-1" afii10095 uni0308
 Colour: ffff
 EndChar
 
