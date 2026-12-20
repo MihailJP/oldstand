@@ -23,7 +23,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1300612368
-ModificationTime: 1797736231
+ModificationTime: 1797748788
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -1855,7 +1855,7 @@ Grid
 EndSplineSet
 TeXData: 1 0 510026 293601 146800 97867 478151 1048576 97867 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
 AnchorClass2: "Dotaccent" "'mark' Positioning for Dotaccent" "Enclosing" "'mark' Positioning for Enclosing Figures" "Top" "'mark' Positioning for Top Accents" "Bottom" "'mark' Positioning for Bottom Accents" "GreekTop" "'mark' Positioning for Greek Accents" "GreekTopSunken" "'mark' Lower Positioning for Greek Accents" "GreekCap" "'mark' Positioning for Greek Capital Accents" "TopMark" "'mkmk' Standard Mark to Mark Positioning" "GreekTopMark" "'mkmk' Greek Mark to Mark Positioning" "GreekTopMarkSunken" "'mkmk' Greek Lower Mark to Mark Positioning"
-BeginChars: 65649 1983
+BeginChars: 65649 1985
 
 StartChar: space
 Encoding: 32 32 0
@@ -261925,6 +261925,40 @@ SplineSet
  -288 793 -288 793 -288 810 c 128,-1,16
 EndSplineSet
 Ligature2: "Capital Composite Accents-1" uni0308 uni030C
+EndChar
+
+StartChar: uni01F8
+Encoding: 504 504 1983
+Width: 790
+HStem: -18 21G<525.882 578.43> 0 32<-2 89.4949 179.352 260> 680 32<182 281.115 614 694.915 785.554 876> 762 168
+VStem: 434 77<893 924.135>
+DStem2: 97.8761 -18 136.876 -18 0.262189 0.965017<116.967 654.105> 364 712 312 603 0.335279 -0.942119<85.2564 619.329> 533.061 -18 573 -18 0.262189 0.965017<152.329 668.902>
+AnchorPoint: "Bottom" 376 0 basechar 0
+LayerCount: 3
+Fore
+Refer: 1564 -1 N 1 0 0 1 696 0 2
+Refer: 46 78 N 1 0 0 1 0 0 3
+Layer: 2
+Refer: 1564 -1 N 1 0 0 1 696 0 2
+Refer: 46 78 N 1 0 0 1 0 0 3
+Colour: ffff
+EndChar
+
+StartChar: uni01F9
+Encoding: 505 505 1984
+Width: 572
+HStem: -12 30<390.687 442.819> 0 21G<84 156.061> 422 34<137.07 208.176 370.32 433.287> 508 168
+VStem: 183 58<285.155 421.95> 258 76<637 671.284> 335 52<18.2187 121.401> 435 52<322.203 425.807>
+DStem2: 80.7397 -12 146.74 -12 0.262189 0.965017<29.7395 251.769 271.631 393.915> 355 186 403 109 0.394663 0.918826<-100.35 210.705>
+AnchorPoint: "Bottom" 260 0 basechar 0
+LayerCount: 3
+Fore
+Refer: 414 768 N 1 0 0 1 572 0 2
+Refer: 78 110 N 1 0 0 1 0 0 3
+Layer: 2
+Refer: 414 768 N 1 0 0 1 572 0 2
+Refer: 78 110 N 1 0 0 1 0 0 3
+Colour: ffff
 EndChar
 EndChars
 EndSplineFont

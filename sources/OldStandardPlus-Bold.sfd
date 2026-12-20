@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1300650174
-ModificationTime: 1797734608
+ModificationTime: 1797748615
 PfmFamily: 17
 TTFWeight: 700
 TTFWidth: 5
@@ -2004,7 +2004,7 @@ Grid
  340 -46 l 1049
 EndSplineSet
 AnchorClass2: "Dotaccent" "'mark' Positioning for Dotaccent" "Enclosing" "'mark' Positioning for Enclosing Figures" "Top" "'mark' Positioning for Top Accents" "Bottom" "'mark' Positioning for Bottom Accents" "GreekTop" "'mark' Positioning for Greek Accents" "GreekTopSunken" "'mark' Lower Positioning for Greek Accents" "GreekCap" "'mark' Positioning for Greek Capital Accents" "TopMark" "'mkmk' Standard Mark to Mark Positioning" "GreekTopMark" "'mkmk' Greek Mark to Mark Positioning" "GreekTopMarkSunken" "'mkmk' Greek Lower Mark to Mark Positioning"
-BeginChars: 65674 2004
+BeginChars: 65674 2006
 
 StartChar: space
 Encoding: 32 32 0
@@ -236112,6 +236112,39 @@ SplineSet
  -188 800 -188 800 -188 822 c 128,-1,16
 EndSplineSet
 Ligature2: "Capital Composite Accents-1" uni0308 uni030C
+EndChar
+
+StartChar: uni01F8
+Encoding: 504 504 2004
+Width: 764
+HStem: -18 21G<578.019 630> 0 32<48 116.98 271.02 340> 680 32<48 115.026 464 532.98 687.02 756> 760 188
+VStem: 174 40<77.9264 517> 270 180 590 40<255 634.074>
+DStem2: 270 712 218 517 0.573583 -0.819148<0 83.3848 129.908 557.897>
+AnchorPoint: "Bottom" 418 0 basechar 0
+LayerCount: 3
+Fore
+Refer: 1560 -1 N 1 0 0 1 680 0 2
+Refer: 46 78 N 1 0 0 1 0 0 3
+Layer: 2
+Refer: 1560 -1 N 1 0 0 1 680 0 2
+Refer: 46 78 N 1 0 0 1 0 0 3
+Colour: ffff
+EndChar
+
+StartChar: uni01F9
+Encoding: 505 505 2005
+Width: 556
+HStem: 0 24<40 93.8047 210.195 258 306 353.805 470.195 524> 450 24<40 93.8047> 454 32<283.37 340.545> 524 188
+VStem: 94 116<24.0029 369.143 385 449.997> 142 180 354 116<24.0029 426.77>
+AnchorPoint: "Bottom" 268 0 basechar 0
+LayerCount: 3
+Fore
+Refer: 413 768 N 1 0 0 1 540 0 2
+Refer: 78 110 N 1 0 0 1 0 0 3
+Layer: 2
+Refer: 413 768 N 1 0 0 1 540 0 2
+Refer: 78 110 N 1 0 0 1 0 0 3
+Colour: ffff
 EndChar
 EndChars
 EndSplineFont
