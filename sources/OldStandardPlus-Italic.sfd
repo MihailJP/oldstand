@@ -23,7 +23,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1300612368
-ModificationTime: 1797751983
+ModificationTime: 1797777220
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -57,35 +57,36 @@ OS2CapHeight: 712
 OS2XHeight: 456
 OS2FamilyClass: 768
 OS2Vendor: 'PfEd'
-Lookup: 3 0 0 "'aalt' Access All Alternates in Latin lookup 0" { "'aalt' Access All Alternates in Latin lookup 0 subtable"  } ['aalt' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 4 0 0 "'ccmp' Standard Glyph Composition" { "'ccmp' Standard Glyph Composition-1"  } ['ccmp' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 5 0 0 "'ccmp' Decompose Accented" { "'ccmp' Decompose Accented"  } ['ccmp' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 5 0 0 "'ccmp' Capital and Composite Accents" { "'ccmp' Capital and Composite Accents-1"  } ['ccmp' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 5 0 0 "'ccmp' Greek Capital and Composite Accents" { "'ccmp' Greek Capital and Composite Accents-1"  } ['ccmp' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 1 0 0 "'locl'&'ss01' Localized Forms for Romanian" { "'locl' Localized Forms for Romanian-1"  } ['locl' ('latn' <'MOL ' 'ROM ' > ) 'ss01' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 3 0 0 "'aalt' Access All Alternates in Latin lookup 0" { "'aalt' Access All Alternates in Latin lookup 0 subtable"  } ['aalt' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 4 0 0 "'ccmp' Standard Glyph Composition" { "'ccmp' Standard Glyph Composition-1"  } ['ccmp' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 5 0 0 "'ccmp' Decompose Accented" { "'ccmp' Decompose Accented"  } ['ccmp' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 5 0 0 "'ccmp' Capital and Composite Accents" { "'ccmp' Capital and Composite Accents-1"  } ['ccmp' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 5 0 0 "'ccmp' Greek Capital and Composite Accents" { "'ccmp' Greek Capital and Composite Accents-1"  } ['ccmp' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 1 0 0 "'locl'&'ss01' Localized Forms for Romanian" { "'locl' Localized Forms for Romanian-1"  } ['locl' ('latn' <'MOL ' 'ROM ' > ) 'ss01' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
 Lookup: 1 0 0 "'locl' Localized Forms for Greek" { "'locl' Localized Forms for Greek-1"  } ['locl' ('grek' <'dflt' > ) ]
 Lookup: 1 0 0 "'locl' Localized Forms for Macedonian and Serbian" { "'locl' Localized Forms for Macedonian and Serbian-1"  } ['locl' ('cyrl' <'MKD ' 'SRB ' > ) ]
-Lookup: 1 0 0 "'ss11' Localized Forms for Serbian" { "'locl' Localized Forms for Serbian-1"  } ['ss11' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 1 0 0 "'ss11' Localized Forms for Serbian" { "'locl' Localized Forms for Serbian-1"  } ['ss11' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
 Lookup: 1 0 0 "'locl' Localized Forms for Bulgarian" { "'locl' Localized Forms for Bulgarian-1" ("bgr") } ['locl' ('cyrl' <'BGR ' > ) ]
 Lookup: 5 0 0 "'locl' Catalan punt volat" { "'locl' Catalan punt volat-1"  } ['locl' ('latn' <'CAT ' > ) ]
-Lookup: 1 0 0 "'locl'&'ss14' Localized Forms for Old Slavonic" { "'locl' Localized Forms for Old Slavonic-1" ("csl") } ['locl' ('cyrl' <'CSL ' > ) 'ss14' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 5 0 0 "'ccmp' Low Variants for Accents" { "'ccmp' Low Variants for Accents-1"  } ['ccmp' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 1 0 0 "'ss02' Insular Forms for Old English" { "'ss02' Insular Forms for Old English-1"  } ['ss02' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 1 0 0 "'ss05' Greek Closed Theta" { "'ss05' Greek Closed Theta-1"  } ['ss05' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 6 8 0 "'ss06' Medial/Final Forms for Greek" { "'ss06' Medial/Final Forms for Greek-1"  } ['ss06' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 1 0 0 "'ss12' Optional Serbian Variant Forms" { "'ss12' Optional Serbian Variant Forms-1"  } ['ss12' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 1 0 0 "'mgrk' Mathematical Greek" { "'mgrk' Mathematical Greek-1" ("mgrk") } ['mgrk' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 1 0 0 "'salt' Stylistic Alternatives" { "'salt' Stylistic Alternatives-1"  } ['salt' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 1 0 0 "'subs' Subscript Forms" { "'subs' Subscript Forms-1" ("inferior") } ['subs' ('DFLT' <'dflt' > 'cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 1 0 0 "'sups' Superscript Forms" { "'sups' Superscript Forms-1" ("superior") } ['frac' ('DFLT' <'dflt' > 'cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) 'sups' ('DFLT' <'dflt' > 'cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 1 0 0 "'case' Case-Sensitive Forms for Greek" { "'case' Case-Sensitive Forms for Greek-1"  } ['case' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 4 0 1 "'rlig' Standard Ligatures with ZWJ" { "'rlig' Standard Ligatures with ZWJ"  } ['rlig' ('cyrl' <'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 1 0 0 "'locl' Localized Forms for Marshallese" { "'locl' Localized Forms for Marshallese-1" ("mah") } ['locl' ('latn' <'MAH ' > ) ]
+Lookup: 1 0 0 "'locl'&'ss14' Localized Forms for Old Slavonic" { "'locl' Localized Forms for Old Slavonic-1" ("csl") } ['locl' ('cyrl' <'CSL ' > ) 'ss14' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 5 0 0 "'ccmp' Low Variants for Accents" { "'ccmp' Low Variants for Accents-1"  } ['ccmp' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 1 0 0 "'ss02' Insular Forms for Old English" { "'ss02' Insular Forms for Old English-1"  } ['ss02' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 1 0 0 "'ss05' Greek Closed Theta" { "'ss05' Greek Closed Theta-1"  } ['ss05' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 6 8 0 "'ss06' Medial/Final Forms for Greek" { "'ss06' Medial/Final Forms for Greek-1"  } ['ss06' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 1 0 0 "'ss12' Optional Serbian Variant Forms" { "'ss12' Optional Serbian Variant Forms-1"  } ['ss12' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 1 0 0 "'mgrk' Mathematical Greek" { "'mgrk' Mathematical Greek-1" ("mgrk") } ['mgrk' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 1 0 0 "'salt' Stylistic Alternatives" { "'salt' Stylistic Alternatives-1"  } ['salt' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 1 0 0 "'subs' Subscript Forms" { "'subs' Subscript Forms-1" ("inferior") } ['subs' ('DFLT' <'dflt' > 'cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 1 0 0 "'sups' Superscript Forms" { "'sups' Superscript Forms-1" ("superior") } ['frac' ('DFLT' <'dflt' > 'cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) 'sups' ('DFLT' <'dflt' > 'cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 1 0 0 "'case' Case-Sensitive Forms for Greek" { "'case' Case-Sensitive Forms for Greek-1"  } ['case' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 4 0 1 "'rlig' Standard Ligatures with ZWJ" { "'rlig' Standard Ligatures with ZWJ"  } ['rlig' ('cyrl' <'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'ROM ' 'TRK ' 'dflt' > ) ]
 Lookup: 4 0 0 "'liga' Standard Ligatures for Nederlands" { "'liga' Standard Ligatures for Nederlands-1"  } ['liga' ('latn' <'NLD ' > ) ]
-Lookup: 4 0 1 "'liga' Standard Ligatures for Latin" { "'liga' Standard Ligatures for Latin-1"  } ['liga' ('latn' <'AZE ' 'CAT ' 'CRT ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 4 0 1 "'liga' Standard Ligatures for Latin except Turkish" { "'liga' Standard Ligatures for Latin except Turkish-1"  } ['liga' ('latn' <'MOL ' 'NLD ' 'ROM ' 'dflt' > ) ]
+Lookup: 4 0 1 "'liga' Standard Ligatures for Latin" { "'liga' Standard Ligatures for Latin-1"  } ['liga' ('latn' <'AZE ' 'CAT ' 'CRT ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 4 0 1 "'liga' Standard Ligatures for Latin except Turkish" { "'liga' Standard Ligatures for Latin except Turkish-1"  } ['liga' ('latn' <'MAH ' 'MOL ' 'NLD ' 'ROM ' 'dflt' > ) ]
 Lookup: 4 0 0 "'dlig' Discretionary Ligatures for German" { "'dlig' Discretionary Ligatures for German-1"  } ['dlig' ('latn' <'DEU ' > ) ]
-Lookup: 1 0 0 "'frac' Diagonal Fractions" { "'frac' Diagonal Fractions-1"  } ['frac' ('DFLT' <'dflt' > 'cyrl' <'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 6 0 0 "'frac' Diagonal Fractions Contextual" { "'frac' Diagonal Fractions Contextual-1"  } ['frac' ('DFLT' <'dflt' > 'cyrl' <'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 1 0 0 "'frac' Diagonal Fractions" { "'frac' Diagonal Fractions-1"  } ['frac' ('DFLT' <'dflt' > 'cyrl' <'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 6 0 0 "'frac' Diagonal Fractions Contextual" { "'frac' Diagonal Fractions Contextual-1"  } ['frac' ('DFLT' <'dflt' > 'cyrl' <'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'ROM ' 'TRK ' 'dflt' > ) ]
 Lookup: 1 0 0 "Dotless Variants" { "Dotless Variants-1"  } []
 Lookup: 2 0 0 "Decompose Accented" { "Decompose Accented-1"  } []
 Lookup: 1 0 0 "Low Variants for Accents" { "Low Variants for Accents-1" ("low ") } []
@@ -105,11 +106,11 @@ Lookup: 1 0 0 "Cyrillic Capital Accents" { "Cyrillic Capital Accents-1" ("cap") 
 Lookup: 1 0 0 "Medial/Final forms for Greek" { "Initial/Final Forms for Greek-1"  } []
 Lookup: 1 0 0 "Superscripts to Denominators" { "Superscripts to Denominators-1" ("dnom") } []
 Lookup: 4 0 0 "Punt volat composition" { "Punt volat composition-1"  } []
-Lookup: 263 0 0 "'dist' Enclosed Cyrillic Letters" { "'dist' Enclosed Cyrillic Letters-1"  } ['dist' ('DFLT' <'dflt' > 'cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 263 0 0 "'dist' Greek Caps after Accents Positioning" { "'dist' Greek Caps after Accents Positioning-1"  } ['dist' ('DFLT' <'dflt' > 'cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 260 0 0 "'mark' Mark Positioning" { "'mark' Positioning for Top Accents"  "'mark' Positioning for Dotaccent"  "'mark' Positioning for Bottom Accents"  "'mark' Positioning for Enclosing Figures"  "'mark' Positioning for Greek Accents"  "'mark' Lower Positioning for Greek Accents"  "'mark' Positioning for Greek Capital Accents"  } ['mark' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 262 0 0 "'mkmk' Mark to Mark Positioning" { "'mkmk' Standard Mark to Mark Positioning"  "'mkmk' Greek Mark to Mark Positioning"  "'mkmk' Greek Lower Mark to Mark Positioning"  } ['mkmk' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 258 8 0 "'kern' Horizontal Kerning" { "'kern' Horizontal Kerning for Latin" [150,0,0] "'kern' Horizontal Kerning for Greek"  "'kern' Horizontal Kerning for Cyrillic" [150,0,0] } ['kern' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 263 0 0 "'dist' Enclosed Cyrillic Letters" { "'dist' Enclosed Cyrillic Letters-1"  } ['dist' ('DFLT' <'dflt' > 'cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 263 0 0 "'dist' Greek Caps after Accents Positioning" { "'dist' Greek Caps after Accents Positioning-1"  } ['dist' ('DFLT' <'dflt' > 'cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 260 0 0 "'mark' Mark Positioning" { "'mark' Positioning for Top Accents"  "'mark' Positioning for Dotaccent"  "'mark' Positioning for Bottom Accents"  "'mark' Positioning for Enclosing Figures"  "'mark' Positioning for Greek Accents"  "'mark' Lower Positioning for Greek Accents"  "'mark' Positioning for Greek Capital Accents"  } ['mark' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 262 0 0 "'mkmk' Mark to Mark Positioning" { "'mkmk' Standard Mark to Mark Positioning"  "'mkmk' Greek Mark to Mark Positioning"  "'mkmk' Greek Lower Mark to Mark Positioning"  } ['mkmk' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 258 8 0 "'kern' Horizontal Kerning" { "'kern' Horizontal Kerning for Latin" [150,0,0] "'kern' Horizontal Kerning for Greek"  "'kern' Horizontal Kerning for Cyrillic" [150,0,0] } ['kern' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
 Lookup: 257 0 0 "Greek Caps after Oxia" { "Greek Caps after Oxia-1"  } []
 Lookup: 257 0 0 "Greek Caps after Varia" { "Greek Caps after Varia-1"  } []
 Lookup: 257 0 0 "Greek Caps after Breathings" { "Greek Caps after Breathings-1"  } []
@@ -1855,7 +1856,7 @@ Grid
 EndSplineSet
 TeXData: 1 0 510026 293601 146800 97867 478151 1048576 97867 783286 444596 497025 792723 393216 433062 380633 303038 157286 324010 404750 52429 2506097 1059062 262144
 AnchorClass2: "Dotaccent" "'mark' Positioning for Dotaccent" "Enclosing" "'mark' Positioning for Enclosing Figures" "Top" "'mark' Positioning for Top Accents" "Bottom" "'mark' Positioning for Bottom Accents" "GreekTop" "'mark' Positioning for Greek Accents" "GreekTopSunken" "'mark' Lower Positioning for Greek Accents" "GreekCap" "'mark' Positioning for Greek Capital Accents" "TopMark" "'mkmk' Standard Mark to Mark Positioning" "GreekTopMark" "'mkmk' Greek Mark to Mark Positioning" "GreekTopMarkSunken" "'mkmk' Greek Lower Mark to Mark Positioning"
-BeginChars: 65649 1985
+BeginChars: 65653 1989
 
 StartChar: space
 Encoding: 32 32 0
@@ -38259,6 +38260,7 @@ Refer: 436 806 N 1 0 0 1 668 0 2
 Layer: 2
 Refer: 436 806 N 1 0 0 1 668 0 2
 Refer: 44 76 N 1 0 0 1 0 0 2
+Substitution2: "'locl' Localized Forms for Marshallese-1" Lcommaaccent.mah
 Colour: ffff
 EndChar
 
@@ -38279,6 +38281,7 @@ Refer: 436 806 N 1 0 0 1 468 0 2
 Layer: 2
 Refer: 436 806 N 1 0 0 1 468 0 2
 Refer: 76 108 N 1 0 0 1 0 0 2
+Substitution2: "'locl' Localized Forms for Marshallese-1" lcommaaccent.mah
 Colour: ffff
 EndChar
 
@@ -39104,6 +39107,7 @@ Refer: 436 806 N 1 0 0 1 732 0 2
 Layer: 2
 Refer: 436 806 N 1 0 0 1 732 0 2
 Refer: 46 78 N 1 0 0 1 0 0 2
+Substitution2: "'locl' Localized Forms for Marshallese-1" Ncommaaccent.mah
 Ligature2: "'ccmp' Standard Glyph Composition-1" N uni0327
 Colour: ffff
 EndChar
@@ -39126,6 +39130,7 @@ Refer: 436 806 N 1 0 0 1 616 0 2
 Layer: 2
 Refer: 436 806 N 1 0 0 1 616 0 2
 Refer: 78 110 N 1 0 0 1 0 0 2
+Substitution2: "'locl' Localized Forms for Marshallese-1" ncommaaccent.mah
 Ligature2: "'ccmp' Standard Glyph Composition-1" n uni0327
 Colour: ffff
 EndChar
@@ -261984,6 +261989,83 @@ Refer: 78 110 N 1 0 0 1 0 0 3
 Layer: 2
 Refer: 414 768 N 1 0 0 1 572 0 2
 Refer: 78 110 N 1 0 0 1 0 0 3
+Colour: ffff
+EndChar
+
+StartChar: Lcommaaccent.mah
+Encoding: 65649 -1 1985
+Width: 680
+Flags: W
+HStem: -238 24<206.409 281.147> 0 32<-2 103.609 197.755 472.021> 680 32<183 270.346 364.517 470>
+VStem: 160 43<-212.137 -151> 285 30<-65.3594 -3.59375> 317 57<-190.105 -83.4526>
+DStem2: 91.9701 0 182.97 0 0.262189 0.965017<63.0346 698.555> 294 -11 320 -21 0.514496 0.857493<-12.1449 28.9833>
+AnchorPoint: "Top" 344 762 basechar 0
+AnchorPoint: "Dotaccent" 350 782 basechar 0
+LayerCount: 3
+Fore
+Refer: 44 76 N 1 0 0 1 0 0 2
+Refer: 1577 -1 N 1 0 0 1 668 0 2
+Layer: 2
+Refer: 44 76 N 1 0 0 1 0 0 2
+Refer: 1577 -1 N 1 0 0 1 668 0 2
+Colour: ffff
+EndChar
+
+StartChar: lcommaaccent.mah
+Encoding: 65650 -1 1986
+Width: 290
+Flags: W
+HStem: -212 22<13.524 82.018> -154 57<9.244 40.997> -12 34<86.5 157.818> 688 24<109 206.001>
+VStem: -28 37<-187.626 -137> 54 58<22.0502 157> 79 26<-64.0624 -6.65625> 103 50<-178.042 -78.571>
+DStem2: 19.9856 -12 87.2459 -12 0.262189 0.965017<108.262 719.727> 88 -13 109 -21 0.514496 0.857493<-10.7746 28.6403>
+AnchorPoint: "Top" 254 762 basechar 0
+AnchorPoint: "Dotaccent" 260 782 basechar 0
+LayerCount: 3
+Fore
+Refer: 76 108 N 1 0 0 1 0 0 2
+Refer: 437 807 N 1 0 0 1 468 0 2
+Layer: 2
+Refer: 76 108 N 1 0 0 1 0 0 2
+Refer: 437 807 N 1 0 0 1 468 0 2
+Colour: ffff
+EndChar
+
+StartChar: Ncommaaccent.mah
+Encoding: 65651 -1 1987
+Width: 790
+VWidth: 1039
+Flags: W
+HStem: -238 24<270.409 345.147> -18 21G<525.882 578.43> 0 32<-2 89.4949 179.352 260> 680 32<182 281.115 614 694.915 785.554 876>
+VStem: 224 43<-212.137 -151> 349 30<-65.3594 -3.59375> 381 57<-190.105 -83.4526>
+DStem2: 97.8761 -18 136.876 -18 0.262189 0.965017<116.967 654.105> 364 712 312 603 0.335279 -0.942119<85.2564 619.329> 358 -11 384 -21 0.514496 0.857493<-12.1449 28.9833> 533.061 -18 573 -18 0.262189 0.965017<152.329 668.902>
+AnchorPoint: "Top" 540 762 basechar 0
+AnchorPoint: "Dotaccent" 546 782 basechar 0
+LayerCount: 3
+Fore
+Refer: 46 78 N 1 0 0 1 0 0 2
+Refer: 1577 -1 N 1 0 0 1 732 0 2
+Layer: 2
+Refer: 46 78 N 1 0 0 1 0 0 2
+Refer: 1577 -1 N 1 0 0 1 732 0 2
+Colour: ffff
+EndChar
+
+StartChar: ncommaaccent.mah
+Encoding: 65652 -1 1988
+Width: 572
+Flags: W
+HStem: -212 22<161.524 230.018> -154 57<157.244 188.997> -12 30<390.687 442.819> 0 21G<84 156.061> 422 34<137.07 208.176 370.32 433.287>
+VStem: 120 37<-187.626 -137> 183 58<285.155 421.95> 227 26<-64.0624 -6.65625> 251 50<-178.042 -78.571> 335 52<18.2187 121.401> 435 52<322.203 425.807>
+DStem2: 80.7397 -12 146.74 -12 0.262189 0.965017<29.7395 251.769 271.631 393.915> 236 -13 257 -21 0.514496 0.857493<-10.7746 28.6403> 355 186 403 109 0.394663 0.918826<-100.35 210.705>
+AnchorPoint: "Top" 350 508 basechar 0
+AnchorPoint: "Dotaccent" 356 528 basechar 0
+LayerCount: 3
+Fore
+Refer: 78 110 N 1 0 0 1 0 0 2
+Refer: 437 807 N 1 0 0 1 616 0 2
+Layer: 2
+Refer: 78 110 N 1 0 0 1 0 0 2
+Refer: 437 807 N 1 0 0 1 616 0 2
 Colour: ffff
 EndChar
 EndChars
