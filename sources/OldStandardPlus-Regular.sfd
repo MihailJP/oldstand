@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1300584531
-ModificationTime: 1797779689
+ModificationTime: 1797942281
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -174,7 +174,7 @@ KernClass2: 25 26 "'kern' Horizontal Kerning for Latin"
  9 F uni1E1E
  136 G N Ntilde Gcircumflex Gbreve Gdotaccent Gcommaaccent Nacute Ncommaaccent uni019D Gcaron uni01F4 uni1E20 uni1E44 uni1E46 uni1E48 uni1E4A
  29 J Jcircumflex uni01C7 uni01CA
- 46 K Kcommaaccent uni0198 uni1E30 uni1E32 uni1E34
+ 54 K Kcommaaccent uni0198 uni1E30 uni1E32 uni1E34 uni2C69
  47 L Lacute Lslash uni1E36 uni1E38 uni1E3A uni1E3C
  255 O Ograve Oacute Ocircumflex Otilde Odieresis Omacron Obreve Ohungarumlaut uni018E Ohorn uni01D1 Oogonek uni01EC uni020C uni020E uni1E4C uni1E4E uni1E50 uni1E52 uni1ECC uni1ECE uni1ED0 uni1ED2 uni1ED4 uni1ED6 uni1ED8 uni1EDA uni1EDC uni1EDE uni1EE0 uni1EE2
  17 P uni1E54 uni1E56
@@ -1945,7 +1945,7 @@ Grid
  340 -46 l 1049
 EndSplineSet
 AnchorClass2: "Dotaccent" "'mark' Positioning for Dotaccent" "Enclosing" "'mark' Positioning for Enclosing Figures" "Top" "'mark' Positioning for Top Accents" "Bottom" "'mark' Positioning for Bottom Accents" "GreekTop" "'mark' Positioning for Greek Accents" "GreekTopSunken" "'mark' Lower Positioning for Greek Accents" "GreekCap" "'mark' Positioning for Greek Capital Accents" "TopMark" "'mkmk' Standard Mark to Mark Positioning" "GreekTopMark" "'mkmk' Greek Mark to Mark Positioning" "GreekTopMarkSunken" "'mkmk' Greek Lower Mark to Mark Positioning"
-BeginChars: 65680 2092
+BeginChars: 65680 2098
 
 StartChar: space
 Encoding: 32 32 0
@@ -255937,6 +255937,1070 @@ Layer: 2
 Refer: 78 110 N 1 0 0 1 0 0 2
 Refer: 437 807 N 1 0 0 1 538 0 2
 Colour: ffff
+EndChar
+
+StartChar: uni2C67
+Encoding: 11367 11367 2092
+Width: 800
+VWidth: 1039
+Flags: W
+HStem: 0 32<62 159.517 254.483 352 456 553.517> 358 32<253 555> 680 32<62 159.517 254.483 352 456 553.517 648.483 746>
+VStem: 161 92<32.323 358 390 679.677> 555 92<32.3569 358 390 679.677> 743 25<-200 -109.898>
+AnchorPoint: "Dotaccent" 404 782 basechar 0
+AnchorPoint: "Bottom" 404 0 basechar 0
+AnchorPoint: "Top" 404 762 basechar 0
+LayerCount: 3
+Fore
+Refer: 1761 1186 N 1 0 0 1 0 0 2
+Layer: 2
+Refer: 1761 1186 N 1 0 0 1 0 0 2
+Colour: ffff
+EndChar
+
+StartChar: uni2C68
+Encoding: 11368 11368 2093
+Width: 550
+Flags: W
+HStem: -156 21G<520 540> 0 24<28 104.812 179.188 242 312 374.812> 440 28<256.421 342.329> 688 24<28 104.812>
+VStem: 106 72<24 362.663 374 688> 376 72<24.2155 408.771>
+AnchorPoint: "Dotaccent" 264 772 basechar 0
+AnchorPoint: "Bottom" 286 0 basechar 0
+AnchorPoint: "Top" 264 752 basechar 0
+LayerCount: 3
+Fore
+Refer: 1963 1319 N 1 0 0 1 0 0 2
+Layer: 2
+Refer: 1963 1319 N 1 0 0 1 0 0 2
+Colour: ffff
+EndChar
+
+StartChar: uni2C69
+Encoding: 11369 11369 2094
+Width: 788
+VWidth: 1039
+Flags: W
+HStem: 0 32<62 159.643 254.357 347 412 505.155> 680 32<62 159.643 254.357 347 436 498.756 619.518 700>
+VStem: 161 92<32.2373 300 343 679.787>
+DStem2: 253 343 253 300 0.70266 0.711526<0 87.4933 181.541 375.64> 402 451 336 384 0.477552 -0.878603<27.348 399.097>
+TtInstrs:
+SVTCA[y-axis]
+PUSHB_3
+ 0
+ 3
+ 0
+CALL
+PUSHB_1
+ 41
+SHP[rp1]
+PUSHB_2
+ 1
+ 9
+MIRP[rp0,min,rnd,black]
+PUSHB_2
+ 43
+ 54
+SHP[rp2]
+SHP[rp2]
+PUSHB_3
+ 0
+ 3
+ 0
+CALL
+PUSHB_1
+ 32
+MDRP[min,rnd,black]
+PUSHB_3
+ 0
+ 32
+ 10
+CALL
+PUSHB_4
+ 64
+ 0
+ 35
+ 9
+CALL
+PUSHB_3
+ 9
+ 6
+ 0
+CALL
+PUSHB_1
+ 23
+SHP[rp1]
+PUSHB_2
+ 8
+ 9
+MIRP[rp0,min,rnd,black]
+PUSHB_3
+ 11
+ 21
+ 25
+SHP[rp2]
+SHP[rp2]
+SHP[rp2]
+SVTCA[x-axis]
+PUSHB_1
+ 57
+MDAP[rnd]
+PUSHB_1
+ 4
+MDRP[rp0,rnd,white]
+PUSHB_2
+ 51
+ 16
+MIRP[rp0,min,rnd,black]
+PUSHB_1
+ 15
+SHP[rp2]
+PUSHB_3
+ 51
+ 4
+ 10
+CALL
+PUSHB_4
+ 64
+ 51
+ 56
+ 9
+CALL
+PUSHB_1
+ 10
+SHP[rp2]
+PUSHB_3
+ 4
+ 51
+ 10
+CALL
+PUSHB_4
+ 64
+ 4
+ 0
+ 9
+CALL
+PUSHB_1
+ 8
+SHP[rp2]
+PUSHB_1
+ 51
+SRP0
+PUSHB_2
+ 35
+ 1
+CALL
+PUSHB_1
+ 34
+MDRP[min,rnd,black]
+PUSHB_3
+ 35
+ 34
+ 10
+CALL
+PUSHB_4
+ 64
+ 35
+ 42
+ 9
+CALL
+PUSHB_2
+ 58
+ 1
+CALL
+PUSHB_1
+ 54
+SMD
+PUSHW_2
+ 11658
+ -11512
+SPVFS
+SFVTCA[y-axis]
+PUSHB_1
+ 15
+MDAP[no-rnd]
+SFVTPV
+PUSHB_1
+ 16
+MDRP[grey]
+SFVTCA[y-axis]
+PUSHB_2
+ 51
+ 19
+MIRP[rp0,min,black]
+SFVTPV
+PUSHB_1
+ 28
+MDRP[grey]
+PUSHW_2
+ -14395
+ -7824
+SPVFS
+SFVTPV
+PUSHB_1
+ 50
+SRP0
+PUSHB_1
+ 49
+MDRP[grey]
+PUSHB_2
+ 29
+ 15
+MIRP[rp0,min,black]
+PUSHB_1
+ 30
+MDRP[grey]
+PUSHB_2
+ 29
+ 30
+SFVTL[parallel]
+PUSHB_1
+ 51
+SRP0
+PUSHB_4
+ 29
+ 51
+ 28
+ 19
+CALL
+PUSHB_4
+ 50
+ 51
+ 28
+ 19
+CALL
+SVTCA[y-axis]
+PUSHB_8
+ 15
+ 16
+ 28
+ 29
+ 30
+ 49
+ 50
+ 51
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+SVTCA[x-axis]
+PUSHB_6
+ 16
+ 28
+ 29
+ 30
+ 49
+ 50
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+PUSHB_1
+ 64
+SMD
+SVTCA[x-axis]
+PUSHB_2
+ 35
+ 51
+SRP1
+SRP2
+PUSHB_3
+ 22
+ 24
+ 47
+IP
+IP
+IP
+SVTCA[y-axis]
+IUP[y]
+IUP[x]
+EndTTInstrs
+AnchorPoint: "Dotaccent" 384 782 basechar 0
+AnchorPoint: "Bottom" 384 0 basechar 0
+AnchorPoint: "Top" 384 762 basechar 0
+LayerCount: 3
+Fore
+SplineSet
+62 0 m 1
+ 62 32 l 1
+ 134 32 l 2
+ 153 32 161 41 161 59 c 2
+ 161 653 l 2
+ 161 672 153 680 134 680 c 2
+ 62 680 l 1
+ 62 712 l 1
+ 347 712 l 1
+ 347 680 l 1
+ 280 680 l 2
+ 261 680 253 672 253 653 c 2
+ 253 343 l 1
+ 483 578 l 2
+ 500 596 508 613 508 638 c 0
+ 508 662 489 680 463 680 c 2
+ 436 680 l 1
+ 436 712 l 1
+ 700 712 l 1
+ 700 680 l 1
+ 660 680 l 2
+ 632 680 594 646 570 621 c 2
+ 402 451 l 1
+ 608 72 l 2
+ 625 40 654 18 690 18 c 2
+ 756 18 l 1
+ 756 -200 l 1
+ 731 -200 l 1
+ 731 -200 730 -92 682 -37 c 0
+ 663 -17 627 0 589 0 c 2
+ 412 0 l 1
+ 412 32 l 1
+ 479 32 l 2
+ 494 32 506 42 506 53 c 0
+ 506 59 503 72 499 78 c 2
+ 336 384 l 1
+ 253 300 l 1
+ 253 59 l 2
+ 253 41 261 32 280 32 c 2
+ 347 32 l 1
+ 347 0 l 1
+ 62 0 l 1
+EndSplineSet
+Layer: 2
+SplineSet
+62 0 m 1,0,-1
+ 62 32 l 1,1,-1
+ 134 32 l 2,2,3
+ 161 32 161 32 161 59 c 2,4,-1
+ 161 653 l 2,5,6
+ 161 680 161 680 134 680 c 2,7,-1
+ 62 680 l 1,8,-1
+ 62 712 l 1,9,-1
+ 347 712 l 1,10,-1
+ 347 680 l 1,11,-1
+ 280 680 l 2,12,13
+ 253 680 253 680 253 653 c 2,14,-1
+ 253 343 l 1,15,-1
+ 483 578 l 2,16,17
+ 508 604 508 604 508 638 c 0,18,19
+ 508 656 508 656 495 668 c 128,-1,20
+ 482 680 482 680 463 680 c 2,21,-1
+ 436 680 l 1,22,-1
+ 436 712 l 1,23,-1
+ 700 712 l 1,24,-1
+ 700 680 l 1,25,-1
+ 660 680 l 2,26,27
+ 627 680 627 680 570 621 c 2,28,-1
+ 402 451 l 1,29,-1
+ 608 72 l 2,30,31
+ 637 18 637 18 690 18 c 2,32,-1
+ 756 18 l 1,33,-1
+ 756 -200 l 1,34,-1
+ 731 -200 l 1,35,36
+ 731 -188 731 -188 729.5 -168.5 c 128,-1,37
+ 728 -149 728 -149 715.5 -105 c 128,-1,38
+ 703 -61 703 -61 682 -37 c 0,39,40
+ 647 0 647 0 589 0 c 2,41,-1
+ 412 0 l 1,42,-1
+ 412 32 l 1,43,-1
+ 479 32 l 2,44,45
+ 490 32 490 32 498 38.5 c 128,-1,46
+ 506 45 506 45 506 53 c 0,47,48
+ 506 68 506 68 499 78 c 2,49,-1
+ 336 384 l 1,50,-1
+ 253 300 l 1,51,-1
+ 253 59 l 2,52,53
+ 253 32 253 32 280 32 c 2,54,-1
+ 347 32 l 1,55,-1
+ 347 0 l 1,56,-1
+ 62 0 l 1,0,-1
+EndSplineSet
+EndChar
+
+StartChar: uni2C6A
+Encoding: 11370 11370 2095
+Width: 533
+Flags: W
+HStem: -156 21G<503 523> 0 24<28 100.812 175.188 228 278 329.689> 432 24<268 323.941 395.478 472> 688 24<28 100.812>
+VStem: 102 72<24 164 203 688>
+DStem2: 174 203 174 164 0.63466 0.772792<0 42.3318 117.617 254.073> 268 278 220 220 0.574946 -0.818192<19.8577 227.067>
+TtInstrs:
+SVTCA[y-axis]
+PUSHB_3
+ 0
+ 3
+ 0
+CALL
+PUSHB_1
+ 35
+SHP[rp1]
+PUSHB_2
+ 1
+ 7
+MIRP[rp0,min,rnd,black]
+PUSHB_3
+ 28
+ 37
+ 47
+SHP[rp2]
+SHP[rp2]
+SHP[rp2]
+PUSHB_3
+ 31
+ 2
+ 0
+CALL
+PUSHB_3
+ 9
+ 6
+ 0
+CALL
+PUSHB_2
+ 8
+ 7
+MIRP[rp0,min,rnd,black]
+PUSHB_3
+ 18
+ 4
+ 0
+CALL
+PUSHB_2
+ 17
+ 7
+MIRP[rp0,min,rnd,black]
+PUSHB_1
+ 20
+SHP[rp2]
+SVTCA[x-axis]
+PUSHB_1
+ 50
+MDAP[rnd]
+PUSHB_1
+ 4
+MDRP[rp0,rnd,white]
+PUSHB_2
+ 44
+ 12
+MIRP[rp0,min,rnd,black]
+PUSHB_1
+ 11
+SHP[rp2]
+PUSHB_3
+ 44
+ 4
+ 10
+CALL
+PUSHB_4
+ 64
+ 44
+ 49
+ 9
+CALL
+PUSHB_3
+ 4
+ 44
+ 10
+CALL
+PUSHB_4
+ 64
+ 4
+ 0
+ 9
+CALL
+PUSHB_1
+ 8
+SHP[rp2]
+PUSHB_1
+ 44
+SRP0
+PUSHB_2
+ 31
+ 1
+CALL
+PUSHB_1
+ 30
+MDRP[min,rnd,black]
+PUSHB_2
+ 51
+ 1
+CALL
+PUSHB_1
+ 54
+SMD
+PUSHW_2
+ 12661
+ -10398
+SPVFS
+SFVTCA[y-axis]
+PUSHB_1
+ 11
+MDAP[no-rnd]
+SFVTPV
+PUSHB_1
+ 12
+MDRP[grey]
+SFVTCA[y-axis]
+PUSHB_2
+ 44
+ 7
+MIRP[rp0,min,black]
+SFVTPV
+PUSHB_1
+ 24
+MDRP[grey]
+PUSHW_2
+ -13405
+ -9420
+SPVFS
+SFVTPV
+PUSHB_1
+ 43
+SRP0
+PUSHB_1
+ 42
+MDRP[grey]
+PUSHB_2
+ 25
+ 12
+MIRP[rp0,min,black]
+PUSHB_1
+ 26
+MDRP[grey]
+PUSHB_2
+ 25
+ 26
+SFVTL[parallel]
+PUSHB_1
+ 44
+SRP0
+PUSHB_4
+ 25
+ 44
+ 24
+ 19
+CALL
+PUSHB_4
+ 43
+ 44
+ 24
+ 19
+CALL
+SVTCA[y-axis]
+PUSHB_8
+ 11
+ 12
+ 24
+ 25
+ 26
+ 42
+ 43
+ 44
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+SVTCA[x-axis]
+PUSHB_6
+ 12
+ 24
+ 25
+ 26
+ 42
+ 43
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+PUSHB_1
+ 64
+SMD
+SVTCA[x-axis]
+PUSHB_2
+ 31
+ 44
+SRP1
+SRP2
+PUSHB_4
+ 17
+ 19
+ 36
+ 40
+DEPTH
+SLOOP
+IP
+SVTCA[y-axis]
+PUSHB_2
+ 1
+ 0
+SRP1
+SRP2
+PUSHB_1
+ 29
+IP
+IUP[y]
+IUP[x]
+EndTTInstrs
+AnchorPoint: "Dotaccent" 308 528 basechar 0
+AnchorPoint: "Top" 132 752 basechar 0
+AnchorPoint: "Bottom" 282 0 basechar 0
+LayerCount: 3
+Fore
+SplineSet
+28 0 m 1
+ 28 24 l 1
+ 80 24 l 2
+ 96 24 102 30 102 46 c 2
+ 102 666 l 2
+ 102 682 96 688 80 688 c 2
+ 28 688 l 1
+ 28 712 l 1
+ 174 712 l 1
+ 174 203 l 1
+ 310 369 l 2
+ 323 384 328 391 328 406 c 0
+ 328 424 313 432 294 432 c 2
+ 268 432 l 1
+ 268 456 l 1
+ 472 456 l 1
+ 472 432 l 1
+ 440 432 l 2
+ 403 432 379 414 344 371 c 2
+ 268 278 l 1
+ 424 56 l 2
+ 441 32 451 20 465 20 c 2
+ 517 20 l 1
+ 523 -156 l 1
+ 503 -156 l 1
+ 503 -156 497 -102 473 -54 c 0
+ 458 -25 430 0 386 0 c 2
+ 278 0 l 1
+ 278 24 l 1
+ 304 24 l 2
+ 320 24 331 28 331 44 c 0
+ 331 60 326 68 318 80 c 2
+ 220 220 l 1
+ 174 164 l 1
+ 174 46 l 2
+ 174 30 180 24 196 24 c 2
+ 228 24 l 1
+ 228 0 l 1
+ 28 0 l 1
+EndSplineSet
+Layer: 2
+SplineSet
+28 0 m 1,0,-1
+ 28 24 l 1,1,-1
+ 80 24 l 2,2,3
+ 102 24 102 24 102 46 c 2,4,-1
+ 102 666 l 2,5,6
+ 102 688 102 688 80 688 c 2,7,-1
+ 28 688 l 1,8,-1
+ 28 712 l 1,9,-1
+ 174 712 l 1,10,-1
+ 174 203 l 1,11,-1
+ 310 369 l 2,12,13
+ 328 390 328 390 328 406 c 0,14,15
+ 328 432 328 432 294 432 c 2,16,-1
+ 268 432 l 1,17,-1
+ 268 456 l 1,18,-1
+ 472 456 l 1,19,-1
+ 472 432 l 1,20,-1
+ 440 432 l 2,21,22
+ 413 432 413 432 392 418 c 128,-1,23
+ 371 404 371 404 344 371 c 2,24,-1
+ 268 278 l 1,25,-1
+ 424 56 l 2,26,27
+ 450 20 450 20 465 20 c 2,28,-1
+ 517 20 l 1,29,-1
+ 523 -156 l 1,30,-1
+ 503 -156 l 1,31,32
+ 497 -102 497 -102 473 -54 c 0,33,34
+ 445 0 445 0 386 0 c 2,35,-1
+ 278 0 l 1,36,-1
+ 278 24 l 1,37,-1
+ 304 24 l 2,38,39
+ 331 24 331 24 331 44 c 0,40,41
+ 331 60 331 60 318 80 c 2,42,-1
+ 220 220 l 1,43,-1
+ 174 164 l 1,44,-1
+ 174 46 l 2,45,46
+ 174 24 174 24 196 24 c 2,47,-1
+ 228 24 l 1,48,-1
+ 228 0 l 1,49,-1
+ 28 0 l 1,0,-1
+EndSplineSet
+EndChar
+
+StartChar: uni2C6B
+Encoding: 11371 11371 2096
+Width: 652
+VWidth: 1039
+Flags: W
+HStem: 0 32<178 516.464> 456 21G<88 113> 680 32<236.884 482>
+VStem: 88 25<456 503.908>
+DStem2: 68 32 178 32 0.538389 0.842696<59.2228 768.96>
+TtInstrs:
+SVTCA[y-axis]
+PUSHB_3
+ 14
+ 3
+ 0
+CALL
+PUSHB_2
+ 4
+ 9
+MIRP[rp0,min,rnd,black]
+PUSHB_3
+ 14
+ 4
+ 10
+CALL
+PUSHB_4
+ 64
+ 14
+ 7
+ 9
+CALL
+PUSHB_3
+ 2
+ 6
+ 0
+CALL
+PUSHB_2
+ 16
+ 9
+MIRP[rp0,min,rnd,black]
+PUSHB_4
+ 0
+ 7
+ 2
+ 8
+CALL
+SVTCA[x-axis]
+PUSHB_1
+ 24
+MDAP[rnd]
+PUSHB_1
+ 0
+MDRP[rp0,rnd,white]
+PUSHB_1
+ 23
+MDRP[min,rnd,black]
+PUSHB_1
+ 23
+SRP0
+PUSHB_2
+ 7
+ 1
+CALL
+PUSHB_1
+ 6
+MDRP[min,rnd,black]
+PUSHB_3
+ 7
+ 6
+ 10
+CALL
+PUSHB_4
+ 64
+ 7
+ 14
+ 9
+CALL
+PUSHB_1
+ 15
+SHP[rp2]
+PUSHB_2
+ 25
+ 1
+CALL
+PUSHB_1
+ 54
+SMD
+PUSHW_2
+ 13807
+ -8821
+SPVFS
+SFVTCA[y-axis]
+PUSHB_1
+ 15
+MDAP[no-rnd]
+SFVTCA[x-axis]
+PUSHB_1
+ 16
+MDRP[grey]
+PUSHB_2
+ 4
+ 16
+MIRP[rp0,min,black]
+SFVTPV
+PUSHB_1
+ 3
+MDRP[grey]
+SVTCA[y-axis]
+PUSHB_2
+ 3
+ 15
+MDAP[no-rnd]
+MDAP[no-rnd]
+SVTCA[x-axis]
+PUSHB_3
+ 3
+ 4
+ 16
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+PUSHB_1
+ 64
+SMD
+SVTCA[x-axis]
+PUSHB_2
+ 23
+ 0
+SRP1
+SRP2
+PUSHB_1
+ 1
+IP
+PUSHB_1
+ 7
+SRP1
+PUSHB_2
+ 2
+ 9
+IP
+IP
+SVTCA[y-axis]
+IUP[y]
+IUP[x]
+EndTTInstrs
+AnchorPoint: "Dotaccent" 360 782 basechar 0
+AnchorPoint: "Bottom" 360 0 basechar 0
+AnchorPoint: "Top" 360 762 basechar 0
+LayerCount: 3
+Fore
+SplineSet
+88 456 m 1
+ 112 712 l 1
+ 588 712 l 1
+ 588 680 l 1
+ 178 32 l 1
+ 620 32 l 1
+ 620 -200 l 1
+ 595 -200 l 1
+ 595 -200 594 -92 545 -37 c 0
+ 526 -17 492 0 453 0 c 2
+ 68 0 l 1
+ 68 32 l 1
+ 482 680 l 1
+ 294 680 l 2
+ 244 680 204 644 185 622 c 0
+ 132 560 113 457 113 456 c 1
+ 88 456 l 1
+EndSplineSet
+Layer: 2
+SplineSet
+88 456 m 1,0,-1
+ 112 712 l 1,1,-1
+ 588 712 l 1,2,-1
+ 588 680 l 1,3,-1
+ 178 32 l 1,4,-1
+ 620 32 l 1,5,-1
+ 620 -200 l 1,6,-1
+ 595 -200 l 1,7,8
+ 595 -188 595 -188 593.5 -168.5 c 128,-1,9
+ 592 -149 592 -149 579.5 -105 c 128,-1,10
+ 567 -61 567 -61 545 -37 c 0,11,12
+ 510 0 510 0 453 0 c 2,13,-1
+ 68 0 l 1,14,-1
+ 68 32 l 1,15,-1
+ 482 680 l 1,16,-1
+ 294 680 l 2,17,18
+ 235 680 235 680 185 622 c 0,19,20
+ 161 594 161 594 143 552 c 128,-1,21
+ 125 510 125 510 119 485 c 128,-1,22
+ 113 460 113 460 113 456 c 1,23,-1
+ 88 456 l 1,0,-1
+EndSplineSet
+EndChar
+
+StartChar: uni2C6C
+Encoding: 11372 11372 2097
+Width: 440
+Flags: W
+HStem: -156 21G<410 430> 0 24<123 340.37> 432 24<126.927 300>
+DStem2: 40 26 123 24 0.539289 0.842121<43.0768 482.116>
+TtInstrs:
+SVTCA[y-axis]
+PUSHB_3
+ 0
+ 3
+ 0
+CALL
+PUSHB_2
+ 14
+ 7
+MIRP[rp0,min,rnd,black]
+PUSHB_3
+ 17
+ 2
+ 0
+CALL
+PUSHB_3
+ 12
+ 4
+ 0
+CALL
+PUSHB_2
+ 2
+ 7
+MIRP[rp0,min,rnd,black]
+PUSHB_3
+ 2
+ 12
+ 10
+CALL
+PUSHB_4
+ 64
+ 2
+ 10
+ 9
+CALL
+SVTCA[x-axis]
+PUSHB_1
+ 22
+MDAP[rnd]
+PUSHB_1
+ 10
+MDRP[rp0,rnd,white]
+PUSHB_1
+ 1
+SHP[rp2]
+PUSHB_1
+ 9
+MDRP[min,rnd,black]
+PUSHB_1
+ 9
+SRP0
+PUSHB_2
+ 17
+ 1
+CALL
+PUSHB_1
+ 16
+MDRP[min,rnd,black]
+PUSHB_2
+ 23
+ 1
+CALL
+PUSHB_1
+ 54
+SMD
+PUSHW_2
+ 13797
+ -8836
+SPVFS
+SFVTCA[y-axis]
+PUSHB_1
+ 1
+MDAP[no-rnd]
+SFVTCA[x-axis]
+PUSHB_1
+ 2
+MDRP[grey]
+PUSHB_2
+ 14
+ 28
+MIRP[rp0,min,black]
+SFVTPV
+PUSHB_1
+ 13
+MDRP[grey]
+SVTCA[y-axis]
+PUSHB_2
+ 1
+ 13
+MDAP[no-rnd]
+MDAP[no-rnd]
+SVTCA[x-axis]
+PUSHB_3
+ 2
+ 13
+ 14
+MDAP[no-rnd]
+MDAP[no-rnd]
+MDAP[no-rnd]
+PUSHB_1
+ 64
+SMD
+SVTCA[x-axis]
+PUSHB_2
+ 17
+ 9
+SRP1
+SRP2
+PUSHB_1
+ 12
+IP
+SVTCA[y-axis]
+IUP[y]
+IUP[x]
+EndTTInstrs
+AnchorPoint: "Dotaccent" 220 528 basechar 0
+AnchorPoint: "Bottom" 220 0 basechar 0
+AnchorPoint: "Top" 220 508 basechar 0
+LayerCount: 3
+Fore
+SplineSet
+40 0 m 1
+ 40 26 l 1
+ 300 432 l 1
+ 178 432 l 2
+ 133 432 105 411 90 382 c 0
+ 66 334 60 280 60 280 c 1
+ 40 280 l 1
+ 46 456 l 1
+ 382 456 l 1
+ 382 424 l 1
+ 123 24 l 1
+ 424 24 l 1
+ 430 -156 l 1
+ 410 -156 l 1
+ 410 -156 404 -102 380 -54 c 0
+ 365 -25 337 0 293 0 c 2
+ 40 0 l 1
+EndSplineSet
+Layer: 2
+SplineSet
+40 0 m 1,0,-1
+ 40 26 l 1,1,-1
+ 300 432 l 1,2,-1
+ 178 432 l 2,3,4
+ 116 432 116 432 90 382 c 0,5,6
+ 79 361 79 361 71.5 335.5 c 128,-1,7
+ 64 310 64 310 62 295 c 2,8,-1
+ 60 280 l 1,9,-1
+ 40 280 l 1,10,-1
+ 46 456 l 1,11,-1
+ 382 456 l 1,12,-1
+ 382 424 l 1,13,-1
+ 123 24 l 1,14,-1
+ 424 24 l 1,15,-1
+ 430 -156 l 1,16,-1
+ 410 -156 l 1,17,18
+ 404 -102 404 -102 380 -54 c 0,19,20
+ 352 0 352 0 293 0 c 2,21,-1
+ 40 0 l 1,0,-1
+EndSplineSet
 EndChar
 EndChars
 EndSplineFont
