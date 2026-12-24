@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1300650174
-ModificationTime: 1798121326
+ModificationTime: 1798128070
 PfmFamily: 17
 TTFWeight: 700
 TTFWidth: 5
@@ -108,7 +108,8 @@ Lookup: 1 0 0 "Superscripts to Denominators" { "Superscripts to Denominators-1" 
 Lookup: 4 0 0 "Punt volat composition" { "Punt volat composition-1"  } []
 Lookup: 263 0 0 "'dist' Enclosed Cyrillic Letters" { "'dist' Enclosed Cyrillic Letters-1"  } ['dist' ('DFLT' <'dflt' > 'cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
 Lookup: 263 0 0 "'dist' Greek Caps after Accents Positioning" { "'dist' Greek Caps after Accents Positioning-1"  } ['dist' ('DFLT' <'dflt' > 'cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
-Lookup: 260 0 0 "'mark' Mark Positioning" { "'mark' Positioning for Dotaccent"  "'mark' Positioning for Top Accents"  "'mark' Positioning for Bottom Accents"  "'mark' Positioning for Enclosing Figures"  "'mark' Positioning for Greek Accents"  "'mark' Lower Positioning for Greek Accents"  "'mark' Positioning for Greek Capital Accents"  } ['mark' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 264 0 0 "'dist' Top-Right Positioning" { "'dist' Top-Right Positioning-1"  } ['dist' ('latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
+Lookup: 260 0 0 "'mark' Mark Positioning" { "'mark' Positioning for Top-Right Accents"  "'mark' Positioning for Dotaccent"  "'mark' Positioning for Top Accents"  "'mark' Positioning for Bottom Accents"  "'mark' Positioning for Enclosing Figures"  "'mark' Positioning for Greek Accents"  "'mark' Lower Positioning for Greek Accents"  "'mark' Positioning for Greek Capital Accents"  } ['mark' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'ROM ' 'TRK ' 'dflt' > ) ]
 Lookup: 262 0 0 "'mkmk' Mark to Mark Positioning" { "'mkmk' Standard Mark to Mark Positioning"  "'mkmk' Greek Mark to Mark Positioning"  "'mkmk' Greek Lower Mark to Mark Positioning"  } ['mkmk' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
 Lookup: 258 8 0 "'kern' Horizontal Kerning" { "'kern' Horizontal Kerning for Latin" [150,0,0] "'kern' Horizontal Kerning for Greek"  "'kern' Horizontal Kerning for Cyrillic" [150,0,0] } ['kern' ('cyrl' <'BGR ' 'CSL ' 'MKD ' 'SRB ' 'dflt' > 'grek' <'dflt' > 'latn' <'AZE ' 'CAT ' 'CRT ' 'DEU ' 'MAH ' 'MOL ' 'NLD ' 'ROM ' 'TRK ' 'dflt' > ) ]
 Lookup: 257 0 0 "Greek Caps after Oxia" { "Greek Caps after Oxia-1"  } []
@@ -118,6 +119,7 @@ Lookup: 257 0 0 "Greek Caps after a Breathing and Oxia" { "Greek Caps after a Br
 Lookup: 257 0 0 "Greek Caps after a Breathing and Varia" { "Greek Caps after a Breathing and Varia-1"  } []
 Lookup: 257 0 0 "Greek Caps after a Breathing and Perispomeni" { "Greek Caps after a Breathing and Perispomeni-1"  } []
 Lookup: 257 0 0 "Enclosed Cyrillic Letters" { "Enclosed Cyrillic Letters-1"  } []
+Lookup: 257 0 0 "Advance Width of O after Top-Right Dot" { "Advance Width of O after Top-Right Dot-1"  "Advance Width of O after Top-Right Dot-2"  } []
 MarkAttachClasses: 1
 DEI: 91125
 KernClass2: 21 26 "'kern' Horizontal Kerning for Greek"
@@ -269,6 +271,33 @@ KernClass2: 24 26 "'kern' Horizontal Kerning for Cyrillic"
  39 afii10087 uni04B3 uni04FD afii10072.bgr
  24 quoteright quotedblright
  0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -64 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -24 {} -12 {} -48 {} -48 {} -76 {} -66 {} -76 {} 0 {} -132 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -138 {} 0 {} 0 {} 0 {} -48 {} -32 {} 0 {} 0 {} 0 {} 0 {} -36 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -74 {} -80 {} -80 {} -36 {} 0 {} -52 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -56 {} -28 {} 0 {} -64 {} -44 {} 0 {} 0 {} -96 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -66 {} -60 {} 0 {} -38 {} 0 {} 0 {} 0 {} -32 {} 0 {} -80 {} -38 {} 0 {} 0 {} 0 {} -60 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -86 {} -128 {} -122 {} -72 {} 0 {} -66 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -36 {} 0 {} 0 {} -66 {} -44 {} 0 {} 0 {} -80 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -52 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -64 {} -72 {} -88 {} -38 {} 0 {} -48 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -52 {} -40 {} 0 {} -68 {} -56 {} 0 {} 0 {} -92 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -144 {} -62 {} 0 {} -88 {} -68 {} -80 {} 0 {} 0 {} -76 {} 0 {} 0 {} -128 {} -104 {} -88 {} -128 {} -128 {} -112 {} -96 {} -144 {} 0 {} 0 {} -84 {} 0 {} 0 {} -48 {} 0 {} -72 {} -62 {} 0 {} -48 {} 0 {} 0 {} 0 {} 0 {} 0 {} -46 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -64 {} -24 {} 0 {} 0 {} -44 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -40 {} 0 {} 0 {} 0 {} 0 {} 0 {} -48 {} 0 {} 0 {} 0 {} -94 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -64 {} -60 {} 0 {} -44 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -28 {} -12 {} 0 {} 0 {} -24 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -42 {} 0 {} 0 {} 0 {} -28 {} 0 {} 0 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -16 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -32 {} 0 {} 0 {} -44 {} -42 {} 0 {} 0 {} -56 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -8 {} 0 {} 0 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -32 {} -80 {} 0 {} 0 {} 0 {} 0 {} 0 {} -92 {} -56 {} 0 {} -60 {} -64 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -64 {} -56 {} 0 {} -80 {} -80 {} 0 {} 0 {} -104 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -84 {} -32 {} 0 {} 0 {} 0 {} 0 {} 0 {} -176 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -66 {} -76 {} 0 {} -132 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} 0 {} -80 {} 0 {} -138 {}
+ChainPos2: class "'dist' Top-Right Positioning-1" 2 2 3 3
+  Class: 403 O o Ograve Oacute Ocircumflex Otilde Odieresis ograve oacute ocircumflex otilde odieresis Omacron omacron Obreve obreve Ohungarumlaut ohungarumlaut uni01D1 uni01D2 Oogonek oogonek uni01EC uni01ED uni020C uni020D uni020E uni020F uni1E4C uni1E4D uni1E4E uni1E4F uni1E50 uni1E51 uni1E52 uni1E53 uni1ECC uni1ECD uni1ECE uni1ECF uni1ED0 uni1ED1 uni1ED2 uni1ED3 uni1ED4 uni1ED5 uni1ED6 uni1ED7 uni1ED8 uni1ED9
+  BClass: 403 O o Ograve Oacute Ocircumflex Otilde Odieresis ograve oacute ocircumflex otilde odieresis Omacron omacron Obreve obreve Ohungarumlaut ohungarumlaut uni01D1 uni01D2 Oogonek oogonek uni01EC uni01ED uni020C uni020D uni020E uni020F uni1E4C uni1E4D uni1E4E uni1E4F uni1E50 uni1E51 uni1E52 uni1E53 uni1ECC uni1ECD uni1ECE uni1ECF uni1ED0 uni1ED1 uni1ED2 uni1ED3 uni1ED4 uni1ED5 uni1ED6 uni1ED7 uni1ED8 uni1ED9
+  FClass: 7 uni0358
+  FClass: 1570 gravecomb acutecomb circumflexcmb tildecomb macroncmb brevecmb uni0307 uni0308 hookabovecomb uni030A uni030B uni030C uni030D uni030F uni0311 uni0312 uni0313 uni0314 uni0316 uni0317 dotbelowcomb uni0324 uni0325 uni0326 uni0327 uni0328 uni032C uni032D uni032E uni032F uni0330 uni0331 uni033E uni0342 uni0343 uni0344 uni0345 uni0351 uni0357 uni0359 uni0363 uni0364 uni0365 uni0366 uni0367 uni0368 acutecomb_uni0307 tildecomb_acutecomb tildecomb_uni0308 macroncmb_gravecomb macroncmb_acutecomb macroncmb_brevecmb macroncmb_uni0308 brevecmb_gravecomb brevecmb_acutecomb uni0308_gravecomb uni0308_acutecomb uni030A_acutecomb uni030C_uni0307 uni0486_gravecomb uni0486_acutecomb gravecomb.cap acutecomb.cap circumflexcmb.cap tildecomb.cap macroncmb.cap brevecmb.cap uni0307.cap uni0308.cap uni030A.cap uni030B.cap uni030C.cap uni030F.cap uni0311.cap uni0327.cap uni0328.cap acutecomb_uni0307.cap tildecomb_acutecomb.cap tildecomb_uni0308.cap macroncmb_gravecomb.cap macroncmb_acutecomb.cap macroncmb_brevecmb.cap macroncmb_uni0308.cap brevecmb_gravecomb.cap brevecmb_acutecomb.cap uni0308_gravecomb.cap uni0308_acutecomb.cap uni030A_acutecomb.cap uni030C_uni0307.cap brevecmb.cyrcap brevecmb.cyr gravecomb.grek acutecomb.grek uni0313.grek uni0314.grek uni0308_gravecomb.grek uni0308_uni0342.grek uni0313_gravecomb.grek uni0313_acutecomb.grek uni0313_uni0342.grek uni0314_gravecomb.grek uni0314_acutecomb.grek uni0314_uni0342.grek uni0308.i uni0308_gravecomb.i uni0308_acutecomb.i uni0342.iota uni0313_uni0342.iota uni0314_uni0342.iota uni03080304.cap uni0308030C.cap uni030D.cap
+ 1 0 1
+  ClsList: 1
+  BClsList:
+  FClsList: 1
+ 1
+  SeqLookup: 0 "Advance Width of O after Top-Right Dot"
+ 1 0 2
+  ClsList: 1
+  BClsList:
+  FClsList: 2 1
+ 1
+  SeqLookup: 0 "Advance Width of O after Top-Right Dot"
+ 1 0 3
+  ClsList: 1
+  BClsList:
+  FClsList: 2 2 1
+ 1
+  SeqLookup: 0 "Advance Width of O after Top-Right Dot"
+  ClassNames: "All_Others" "1"
+  BClassNames: "All_Others" "1"
+  FClassNames: "All_Others" "1" "2"
+EndFPST
 ContextSub2: glyph "'locl' Catalan punt volat-1" 0 0 0 2
  String: 18 L periodcentered L
  BString: 0 
@@ -2005,8 +2034,8 @@ Grid
 340 792 m 25
  340 -46 l 1049
 EndSplineSet
-AnchorClass2: "Dotaccent" "'mark' Positioning for Dotaccent" "Enclosing" "'mark' Positioning for Enclosing Figures" "Top" "'mark' Positioning for Top Accents" "Bottom" "'mark' Positioning for Bottom Accents" "GreekTop" "'mark' Positioning for Greek Accents" "GreekTopSunken" "'mark' Lower Positioning for Greek Accents" "GreekCap" "'mark' Positioning for Greek Capital Accents" "TopMark" "'mkmk' Standard Mark to Mark Positioning" "GreekTopMark" "'mkmk' Greek Mark to Mark Positioning" "GreekTopMarkSunken" "'mkmk' Greek Lower Mark to Mark Positioning"
-BeginChars: 65680 2022
+AnchorClass2: "TopRight" "'mark' Positioning for Top-Right Accents" "Dotaccent" "'mark' Positioning for Dotaccent" "Enclosing" "'mark' Positioning for Enclosing Figures" "Top" "'mark' Positioning for Top Accents" "Bottom" "'mark' Positioning for Bottom Accents" "GreekTop" "'mark' Positioning for Greek Accents" "GreekTopSunken" "'mark' Lower Positioning for Greek Accents" "GreekCap" "'mark' Positioning for Greek Capital Accents" "TopMark" "'mkmk' Standard Mark to Mark Positioning" "GreekTopMark" "'mkmk' Greek Mark to Mark Positioning" "GreekTopMarkSunken" "'mkmk' Greek Lower Mark to Mark Positioning"
+BeginChars: 65680 2023
 
 StartChar: space
 Encoding: 32 32 0
@@ -11100,6 +11129,7 @@ IP
 IUP[y]
 IUP[x]
 EndTTInstrs
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Dotaccent" 366 782 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 AnchorPoint: "Top" 366 762 basechar 0
@@ -11150,6 +11180,7 @@ SplineSet
  240 609 240 609 240 506 c 2,27,-1
  240 206 l 2,16,17
 EndSplineSet
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 EndChar
 
 StartChar: P
@@ -17286,6 +17317,7 @@ IP
 IUP[y]
 IUP[x]
 EndTTInstrs
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Dotaccent" 252 528 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 AnchorPoint: "Top" 252 508 basechar 0
@@ -17332,6 +17364,7 @@ SplineSet
  82 91 82 91 65 137.5 c 128,-1,8
  48 184 48 184 48 237 c 128,-1,9
 EndSplineSet
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 EndChar
 
 StartChar: p
@@ -25894,7 +25927,7 @@ SplineSet
  475 620 l 1,73,-1
  283 246 l 1,71,-1
 EndSplineSet
-LCarets2: 2 550 0
+LCarets2: 2 0 550
 Ligature2: "'rlig' Standard Ligatures with ZWJ" A afii301 e
 Ligature2: "'rlig' Standard Ligatures with ZWJ" A afii301 E
 EndChar
@@ -26618,6 +26651,7 @@ Flags: W
 TeX: 79 0
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 760 188
 VStem: 70 170<224.862 487.138> 218 180 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -26626,6 +26660,7 @@ Refer: 1560 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1560 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -26637,6 +26672,7 @@ Flags: W
 TeX: 79 0
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 760 188
 VStem: 70 170<224.862 487.138> 334 180 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -26645,6 +26681,7 @@ Refer: 1561 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1561 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -26656,6 +26693,7 @@ Flags: W
 TeX: 79 0
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 762 168
 VStem: 70 170<224.862 487.138> 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -26664,6 +26702,7 @@ Refer: 1562 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1562 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -26675,6 +26714,7 @@ Flags: W
 TeX: 79 0
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 804 68<372.001 477.59> 840 68<254.41 359.999>
 VStem: 70 170<224.862 487.138> 218 22<800 825.448> 492 22<886.552 912> 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -26683,6 +26723,7 @@ Refer: 1563 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1563 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 MultipleSubs2: "Decompose Accented-1" O tildecomb
 Colour: ffff
 EndChar
@@ -26695,6 +26736,7 @@ Flags: W
 TeX: 79 0
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 794 120<213.745 306.255 425.745 518.255>
 VStem: 70 170<224.862 487.138> 200 120<807.745 900.255> 412 120<807.745 900.255> 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -26703,6 +26745,7 @@ Refer: 1567 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1567 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 MultipleSubs2: "Decompose Accented-1" O uni0308
 Colour: ffff
 EndChar
@@ -28323,7 +28366,7 @@ SplineSet
  431 462 431 462 417.5 412 c 128,-1,86
  404 362 404 362 404 256 c 1,81,-1
 EndSplineSet
-LCarets2: 2 346 0
+LCarets2: 2 0 346
 Ligature2: "'rlig' Standard Ligatures with ZWJ" a afii301 e
 EndChar
 
@@ -29079,6 +29122,7 @@ Flags: W
 TeX: 111 0
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 524 188
 VStem: 48 128<126.793 347.207> 116 180 328 128<126.793 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -29087,6 +29131,7 @@ Refer: 413 768 N 1 0 0 1 514 0 2
 Layer: 2
 Refer: 413 768 N 1 0 0 1 514 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -29097,6 +29142,7 @@ Flags: W
 TeX: 111 0
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 524 188
 VStem: 48 128<126.793 347.207> 208 180 328 128<126.793 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -29105,6 +29151,7 @@ Refer: 414 769 N 1 0 0 1 514 0 2
 Layer: 2
 Refer: 414 769 N 1 0 0 1 514 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -29115,6 +29162,7 @@ Flags: W
 TeX: 111 0
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 524 184
 VStem: 48 128<126.793 347.207> 102 300 328 128<126.793 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -29123,6 +29171,7 @@ Refer: 415 770 N 1 0 0 1 514 0 2
 Layer: 2
 Refer: 415 770 N 1 0 0 1 514 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -29133,6 +29182,7 @@ Flags: W
 TeX: 111 0
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 568 68<258.001 363.59> 604 68<140.41 245.999>
 VStem: 48 128<126.793 347.207> 104 22<564 589.448> 328 128<126.793 347.207> 378 22<650.552 676>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -29141,6 +29191,7 @@ Refer: 416 771 N 1 0 0 1 514 0 2
 Layer: 2
 Refer: 416 771 N 1 0 0 1 514 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 MultipleSubs2: "Decompose Accented-1" o tildecomb
 Colour: ffff
 EndChar
@@ -29152,6 +29203,7 @@ Flags: W
 TeX: 111 0
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 558 120<109.745 202.255 301.746 394.256>
 VStem: 48 128<126.793 347.207> 96 120<571.745 664.255> 288.001 120<571.745 664.255> 328 128<126.793 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -29160,6 +29212,7 @@ Refer: 421 776 N 1 0 0 1 514 0 2
 Layer: 2
 Refer: 421 776 N 1 0 0 1 514 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 MultipleSubs2: "Decompose Accented-1" o uni0308
 Colour: ffff
 EndChar
@@ -34985,6 +35038,7 @@ Flags: W
 TeX: 79 0
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 810 64<218 514>
 VStem: 70 170<224.862 487.138> 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -34993,6 +35047,7 @@ Refer: 1564 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1564 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 MultipleSubs2: "Decompose Accented-1" O macroncmb
 Colour: ffff
 EndChar
@@ -35004,6 +35059,7 @@ Flags: W
 TeX: 111 0
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 584 64<122 382>
 VStem: 48 128<126.793 347.207> 328 128<126.793 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -35012,6 +35068,7 @@ Refer: 417 772 N 1 0 0 1 514 0 2
 Layer: 2
 Refer: 417 772 N 1 0 0 1 514 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 MultipleSubs2: "Decompose Accented-1" o macroncmb
 Colour: ffff
 EndChar
@@ -35024,6 +35081,7 @@ Flags: W
 TeX: 79 0
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 762 64<286.768 445.232>
 VStem: 70 170<224.862 487.138> 211 32<876.302 916> 489 32<876.302 916> 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -35032,6 +35090,7 @@ Refer: 1565 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1565 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 MultipleSubs2: "Decompose Accented-1" O brevecmb
 Colour: ffff
 EndChar
@@ -35043,6 +35102,7 @@ Flags: W
 TeX: 111 0
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 540 68<179.266 324.734>
 VStem: 48 128<126.793 347.207> 112 28<658.303 694> 328 128<126.793 347.207> 364 28<658.303 694>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -35051,6 +35111,7 @@ Refer: 419 774 N 1 0 0 1 514 0 2
 Layer: 2
 Refer: 419 774 N 1 0 0 1 514 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 MultipleSubs2: "Decompose Accented-1" o brevecmb
 Colour: ffff
 EndChar
@@ -35063,6 +35124,7 @@ Flags: W
 TeX: 79 0
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 762 188
 VStem: 70 170<224.862 487.138> 272 306 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -35071,6 +35133,7 @@ Refer: 1569 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1569 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -35081,6 +35144,7 @@ Flags: W
 TeX: 111 0
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 524 188
 VStem: 48 128<126.793 347.207> 156 306 328 128<126.793 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -35089,6 +35153,7 @@ Refer: 423 779 N 1 0 0 1 512 0 2
 Layer: 2
 Refer: 423 779 N 1 0 0 1 512 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -35400,7 +35465,7 @@ SplineSet
  240 610 240 610 240 506 c 2,68,-1
  240 206 l 2,57,58
 EndSplineSet
-LCarets2: 2 554 0
+LCarets2: 2 0 554
 Ligature2: "'rlig' Standard Ligatures with ZWJ" O afii301 e
 Ligature2: "'rlig' Standard Ligatures with ZWJ" O afii301 E
 EndChar
@@ -35672,7 +35737,7 @@ SplineSet
  471 462 471 462 457.5 412 c 128,-1,63
  444 362 444 362 444 256 c 1,58,-1
 EndSplineSet
-LCarets2: 2 380 0
+LCarets2: 2 0 380
 Ligature2: "'rlig' Standard Ligatures with ZWJ" o afii301 e
 EndChar
 
@@ -42079,6 +42144,7 @@ IP
 IUP[y]
 IUP[x]
 EndTTInstrs
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Top" 366 762 basechar 0
 AnchorPoint: "Dotaccent" 366 782 basechar 0
 LayerCount: 3
@@ -42146,6 +42212,7 @@ SplineSet
  240 609 240 609 240 506 c 2,46,-1
  240 206 l 2,35,36
 EndSplineSet
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Ligature2: "'ccmp' Standard Composition Rules-1" afii10032 uni0328
 Ligature2: "'ccmp' Standard Composition Rules-1" O uni0328
 EndChar
@@ -42270,6 +42337,7 @@ IP
 IUP[y]
 IUP[x]
 EndTTInstrs
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Top" 252 508 basechar 0
 AnchorPoint: "Dotaccent" 252 528 basechar 0
 LayerCount: 3
@@ -42332,6 +42400,7 @@ SplineSet
  208 462 208 462 192 409 c 128,-1,33
  176 356 176 356 176 237 c 128,-1,34
 EndSplineSet
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Ligature2: "'ccmp' Standard Composition Rules-1" afii10080 uni0328
 Ligature2: "'ccmp' Standard Composition Rules-1" o uni0328
 EndChar
@@ -42342,6 +42411,7 @@ Width: 712
 Flags: W
 HStem: -238 54<331.352 412.324> -177 20G<424 451> 698 32<305.509 426.491> 810 64<218 514>
 VStem: 70 170<225.031 487.138> 244 80<-177.785 -84.2833> 492 170<222.561 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 LayerCount: 3
 Fore
 Refer: 340 490 N 1 0 0 1 0 0 2
@@ -42349,6 +42419,7 @@ Refer: 1564 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1564 -1 N 1 0 0 1 628 0 2
 Refer: 340 490 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 MultipleSubs2: "Decompose Accented-1" Oogonek macroncmb
 Colour: ffff
 EndChar
@@ -42359,6 +42430,7 @@ Width: 496
 Flags: W
 HStem: -220 56<212.499 281.929> 462 24<217.876 286.124> 584 64<122 382>
 VStem: 48 128<127.939 347.207> 140 68<-159.531 -79.9969> 328 128<125.725 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 LayerCount: 3
 Fore
 Refer: 341 491 N 1 0 0 1 0 0 2
@@ -42366,6 +42438,7 @@ Refer: 417 772 N 1 0 0 1 514 0 2
 Layer: 2
 Refer: 417 772 N 1 0 0 1 514 0 2
 Refer: 341 491 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 MultipleSubs2: "Decompose Accented-1" oogonek macroncmb
 Colour: ffff
 EndChar
@@ -43426,6 +43499,7 @@ VWidth: 1039
 Flags: W
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 762 188
 VStem: 70 170<224.862 487.138> 154 306 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -43434,6 +43508,7 @@ Refer: 1571 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1571 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -43443,6 +43518,7 @@ Width: 504
 Flags: W
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 524 188
 VStem: 39 306 48 128<126.793 347.207> 328 128<126.793 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -43451,6 +43527,7 @@ Refer: 425 783 N 1 0 0 1 513 0 2
 Layer: 2
 Refer: 425 783 N 1 0 0 1 513 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -43461,6 +43538,7 @@ VWidth: 1039
 Flags: W
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 848 76<304.093 427.907>
 VStem: 70 170<224.862 487.138> 213 26<769.308 783.265> 492 170<224.862 487.138> 493 26<769.308 783.265>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -43469,6 +43547,7 @@ Refer: 1572 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1572 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -43478,6 +43557,7 @@ Width: 504
 Flags: W
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 596 76<193.322 310.678>
 VStem: 48 128<126.793 347.207> 114 22<521.455 533.888> 328 128<126.793 347.207> 368 22<521.455 533.888>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -43486,6 +43566,7 @@ Refer: 426 785 N 1 0 0 1 514 0 2
 Layer: 2
 Refer: 426 785 N 1 0 0 1 514 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -100862,6 +100943,7 @@ VWidth: 1039
 Flags: W
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 754 48<330.707 498.167> 778 48<233.833 401.293> 874 78<449 484.551>
 VStem: 70 170<224.862 487.138> 206 17<751.176 765.803> 492 170<224.862 487.138> 509 17<814.197 828.824>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -100870,6 +100952,7 @@ Refer: 1576 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1576 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -100879,6 +100962,7 @@ Width: 504
 VWidth: 0
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 524 68<258.001 363.59> 560 68<140.41 245.999> 656 188
 VStem: 48 128<126.793 347.207> 104 22<520 545.448> 208 180 328 128<126.793 347.207> 378 22<606.552 632>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -100889,6 +100973,7 @@ Layer: 2
 Refer: 79 111 N 1 0 0 1 0 0 2
 Refer: 416 771 N 1 0 0 1 514 -44 2
 Refer: 414 769 N 1 0 0 1 514 132 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -100899,6 +100984,7 @@ VWidth: 1039
 Flags: W
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 754 48<330.707 498.167> 778 48<233.833 401.293> 848 104<213.515 298.485 433.515 518.485>
 VStem: 70 170<224.862 487.138> 204 104<857.515 942.485> 206 17<751.176 765.803> 424 104<857.515 942.485> 492 170<224.862 487.138> 509 17<814.197 828.824>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -100907,6 +100993,7 @@ Refer: 1577 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1577 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -100916,6 +101003,7 @@ Width: 504
 Flags: W
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 530 68<258.001 363.59> 566 68<140.41 245.999> 664 120<109.745 202.255 301.746 394.256>
 VStem: 48 128<126.793 347.207> 96 120<677.745 770.255> 104 22<526 551.448> 288.001 120<677.745 770.255> 328 128<126.793 347.207> 378 22<612.552 638>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -100926,6 +101014,7 @@ Layer: 2
 Refer: 416 771 N 1 0 0 1 514 -38 2
 Refer: 421 776 N 1 0 0 1 514 106 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -100936,6 +101025,7 @@ VWidth: 1039
 Flags: W
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 762 52<218 514>
 VStem: 70 170<224.862 487.138> 218 296<762 814> 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -100944,6 +101034,7 @@ Refer: 1578 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1578 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -100953,6 +101044,7 @@ Width: 504
 Flags: W
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 540 64<122 382> 640 188
 VStem: 48 128<126.793 347.207> 116 180 328 128<126.793 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -100963,6 +101055,7 @@ Layer: 2
 Refer: 413 768 N 1 0 0 1 514 116 2
 Refer: 417 772 N 1 0 0 1 514 -44 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -100973,6 +101066,7 @@ VWidth: 1039
 Flags: W
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 762 52<218 514>
 VStem: 70 170<224.862 487.138> 218 296<762 814> 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -100981,6 +101075,7 @@ Refer: 1579 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1579 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -100990,6 +101085,7 @@ Width: 504
 Flags: W
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 540 64<122 382> 640 188
 VStem: 48 128<126.793 347.207> 208 180 328 128<126.793 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -101000,6 +101096,7 @@ Layer: 2
 Refer: 417 772 N 1 0 0 1 514 -44 2
 Refer: 414 769 N 1 0 0 1 514 116 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -196489,6 +196586,7 @@ Width: 712
 Flags: W
 HStem: -204 148<303.25 408.75> -18 32<305.509 426.491> 698 32<305.509 426.491>
 VStem: 70 170<224.862 487.138> 282 148<-182.75 -77.25> 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Top" 366 762 basechar 0
 AnchorPoint: "Dotaccent" 366 782 basechar 0
 LayerCount: 3
@@ -196498,6 +196596,7 @@ Refer: 47 79 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 47 79 N 1 0 0 1 0 0 2
 Refer: 420 775 N 1 0 0 1 618 -748 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -196508,6 +196607,7 @@ Flags: W
 HStem: -204 148<199.25 304.75> -12 24<217.876 286.124> 462 24<217.876 286.124>
 VStem: 48 128<126.793 347.207> 178 148<-182.75 -77.25> 328 128<126.793 347.207>
 CounterMasks: 1 1c
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Top" 252 508 basechar 0
 AnchorPoint: "Dotaccent" 252 528 basechar 0
 LayerCount: 3
@@ -196517,6 +196617,7 @@ Refer: 79 111 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 79 111 N 1 0 0 1 0 0 2
 Refer: 420 775 N 1 0 0 1 514 -748 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -196526,6 +196627,7 @@ Width: 712
 Flags: W
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 859 44<292.701 332.991> 949 25<307.573 381.21>
 VStem: 70 170<224.862 487.138> 261 31<886 936.157> 400 51<842.461 940.138> 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -196534,6 +196636,7 @@ Refer: 47 79 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 47 79 N 1 0 0 1 0 0 0
 Refer: 1747 777 N 1 0 0 1 594 284 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -196543,6 +196646,7 @@ Width: 504
 Flags: W
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 621 44<188.701 228.991> 711 25<203.573 277.21>
 VStem: 48 128<126.793 347.207> 157 31<648 698.157> 296 51<604.461 702.138> 328 128<126.793 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -196551,6 +196655,7 @@ Refer: 79 111 N 1 0 0 1 0 0 2
 Layer: 2
 Refer: 79 111 N 1 0 0 1 0 0 0
 Refer: 1747 777 N 1 0 0 1 490 46 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -196560,6 +196665,7 @@ Width: 712
 Flags: W
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 762 184 857 188
 VStem: 70 170<224.862 487.138> 206 300 479 180 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -196570,6 +196676,7 @@ Layer: 2
 Refer: 47 79 N 1 0 0 1 0 0 2
 Refer: 415 770 N 1 0 0 1 618 238 2
 Refer: 414 769 N 1 0 0 1 785 333 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -196579,6 +196686,7 @@ Width: 504
 Flags: W
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 524 184 619 188
 VStem: 48 128<126.793 347.207> 102 300 328 128<126.793 347.207> 375 180
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -196589,6 +196697,7 @@ Layer: 2
 Refer: 79 111 N 1 0 0 1 0 0 2
 Refer: 415 770 N 1 0 0 1 514 0 2
 Refer: 414 769 N 1 0 0 1 681 95 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -196598,6 +196707,7 @@ Width: 712
 Flags: W
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 762 184 926 188
 VStem: 70 170<224.862 487.138> 206 300 321 180 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -196608,6 +196718,7 @@ Layer: 2
 Refer: 47 79 N 1 0 0 1 0 0 2
 Refer: 415 770 N 1 0 0 1 618 238 2
 Refer: 413 768 N 1 0 0 1 719 402 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -196617,6 +196728,7 @@ Width: 504
 Flags: W
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 524 184 688 188
 VStem: 48 128<126.793 347.207> 102 300 217 180 328 128<126.793 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -196627,6 +196739,7 @@ Layer: 2
 Refer: 79 111 N 1 0 0 1 0 0 2
 Refer: 415 770 N 1 0 0 1 514 0 2
 Refer: 413 768 N 1 0 0 1 615 164 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -196636,6 +196749,7 @@ Width: 712
 Flags: W
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 762 184 986 44<412.701 452.991> 1076 25<427.573 501.21>
 VStem: 70 170<224.862 487.138> 206 300 381 31<1013 1063.16> 492 170<224.862 487.138> 520 51<969.461 1067.14>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -196646,6 +196760,7 @@ Layer: 2
 Refer: 1747 777 N 1 0 0 1 714 411 2
 Refer: 415 770 N 1 0 0 1 618 238 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -196655,6 +196770,7 @@ Width: 504
 Flags: W
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 524 184 748 44<308.701 348.991> 838 25<323.573 397.21>
 VStem: 48 128<126.793 347.207> 102 300 277 31<775 825.157> 328 128<126.793 347.207> 416 51<731.461 829.138>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -196665,6 +196781,7 @@ Layer: 2
 Refer: 1747 777 N 1 0 0 1 610 173 2
 Refer: 415 770 N 1 0 0 1 514 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -196674,6 +196791,7 @@ Width: 712
 Flags: W
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 762 184 974 68<372.001 477.59> 1010 68<254.41 359.999>
 VStem: 70 170<224.862 487.138> 206 300 218 22<970 995.448> 492 22<1056.55 1082> 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -196684,6 +196802,7 @@ Layer: 2
 Refer: 47 79 N 1 0 0 1 0 0 2
 Refer: 415 770 N 1 0 0 1 618 238 2
 Refer: 416 771 N 1 0 0 1 628 406 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -196693,6 +196812,7 @@ Width: 504
 Flags: W
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 524 184 736 68<268.001 373.59> 772 68<150.41 255.999>
 VStem: 48 128<126.793 347.207> 102 300 114 22<732 757.448> 328 128<126.793 347.207> 388 22<818.552 844>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -196703,6 +196823,7 @@ Layer: 2
 Refer: 79 111 N 1 0 0 1 0 0 2
 Refer: 415 770 N 1 0 0 1 514 0 2
 Refer: 416 771 N 1 0 0 1 524 168 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -196712,6 +196833,7 @@ Width: 712
 Flags: W
 HStem: -204 148<303.25 408.75> -18 32<305.509 426.491> 698 32<305.509 426.491> 762 168
 VStem: 70 170<224.862 487.138> 282 148<-182.75 -77.25> 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 LayerCount: 3
 Fore
 Refer: 47 79 N 1 0 0 1 0 0 2
@@ -196721,6 +196843,7 @@ Layer: 2
 Refer: 1562 -1 N 1 0 0 1 618 0 2
 Refer: 420 775 N 1 0 0 1 618 -748 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -196730,6 +196853,7 @@ Width: 504
 Flags: W
 HStem: -204 148<199.25 304.75> -12 24<217.876 286.124> 462 24<217.876 286.124> 524 184
 VStem: 48 128<126.793 347.207> 102 300 178 148<-182.75 -77.25> 328 128<126.793 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 LayerCount: 3
 Fore
 Refer: 79 111 N 1 0 0 1 0 0 2
@@ -196739,6 +196863,7 @@ Layer: 2
 Refer: 415 770 N 1 0 0 1 514 0 2
 Refer: 420 775 N 1 0 0 1 514 -748 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -197646,6 +197771,7 @@ VWidth: 1039
 Flags: W
 HStem: -18 32<305.509 426.491> 698 32<305.509 426.491> 762 158
 VStem: 70 170<224.862 487.138> 202 328 492 170<224.862 487.138>
+AnchorPoint: "TopRight" 662 698 basechar 0
 AnchorPoint: "Bottom" 366 0 basechar 0
 LayerCount: 3
 Fore
@@ -197654,6 +197780,7 @@ Refer: 1570 -1 N 1 0 0 1 628 0 2
 Layer: 2
 Refer: 1570 -1 N 1 0 0 1 628 0 2
 Refer: 47 79 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-2" dx=0 dy=0 dh=52 dv=0
 Colour: ffff
 EndChar
 
@@ -197663,6 +197790,7 @@ Width: 504
 Flags: W
 HStem: -12 24<217.876 286.124> 462 24<217.876 286.124> 524 170
 VStem: 48 128<126.793 347.207> 106 292 328 128<126.793 347.207>
+AnchorPoint: "TopRight" 486 462 basechar 0
 AnchorPoint: "Bottom" 252 0 basechar 0
 LayerCount: 3
 Fore
@@ -197671,6 +197799,7 @@ Refer: 424 780 N 1 0 0 1 514 0 2
 Layer: 2
 Refer: 424 780 N 1 0 0 1 514 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Position2: "Advance Width of O after Top-Right Dot-1" dx=0 dy=0 dh=74 dv=0
 Colour: ffff
 EndChar
 
@@ -236793,7 +236922,7 @@ SplineSet
  348 514 348 514 330.5 531.5 c 128,-1,66
  313 549 313 549 313 574 c 128,-1,67
 EndSplineSet
-LCarets2: 2 440 296
+LCarets2: 2 296 440
 Ligature2: "'liga' Standard Ligatures for Cyrillic-1" afii10104 afii10104 acutecomb
 Ligature2: "'liga' Standard Ligatures for Cyrillic-1" afii10104 dotlessi uni0308_acutecomb.i
 EndChar
@@ -238587,6 +238716,21 @@ SplineSet
  -294 762 l 1,3,-1
  -294 948 l 25,0,-1
 EndSplineSet
+EndChar
+
+StartChar: uni0358
+Encoding: 856 856 2022
+Width: 0
+Flags: W
+HStem: 544 148<-52.75 52.75>
+VStem: -74 148<565.25 670.75>
+AnchorPoint: "TopRight" 0 618 mark 0
+LayerCount: 3
+Fore
+Refer: 420 775 N 1 0 0 1 262 0 2
+Layer: 2
+Refer: 420 775 N 1 0 0 1 262 0 2
+Colour: ffff
 EndChar
 EndChars
 EndSplineFont
