@@ -54324,6 +54324,7 @@ EndChar
 StartChar: uni0305
 Encoding: 773 773 419
 Width: 0
+GlyphClass: 4
 Flags: W
 HStem: 822 40<-294 216>
 LayerCount: 3
@@ -55681,6 +55682,7 @@ StartChar: uni0328
 Encoding: 808 808 438
 Width: 0
 VWidth: 959
+GlyphClass: 4
 Flags: W
 TeX: 117 0
 HStem: -220 57<-412.362 -346.645>
@@ -55862,6 +55864,7 @@ EndChar
 StartChar: uni0332
 Encoding: 818 818 445
 Width: 0
+GlyphClass: 4
 Flags: W
 HStem: -158 40<-551 -41>
 LayerCount: 3
@@ -55876,6 +55879,7 @@ EndChar
 StartChar: uni0333
 Encoding: 819 819 446
 Width: 0
+GlyphClass: 4
 Flags: W
 HStem: -272 40<-580 -70> -158 40<-551 -41>
 LayerCount: 3
@@ -56833,6 +56837,7 @@ EndChar
 StartChar: uni035C
 Encoding: 860 860 455
 Width: 0
+GlyphClass: 4
 Flags: W
 HStem: -238 56<-216.144 22.5742>
 LayerCount: 3
@@ -56847,6 +56852,7 @@ EndChar
 StartChar: uni035D
 Encoding: 861 861 456
 Width: 0
+GlyphClass: 4
 Flags: W
 HStem: 682 56<-36.1441 202.574>
 LayerCount: 3
@@ -56861,6 +56867,7 @@ EndChar
 StartChar: uni0361
 Encoding: 865 865 457
 Width: 0
+GlyphClass: 4
 Flags: W
 HStem: 764 56<17.4258 256.144>
 LayerCount: 3

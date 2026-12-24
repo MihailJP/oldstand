@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1300650174
-ModificationTime: 1797956698
+ModificationTime: 1798117807
 PfmFamily: 17
 TTFWeight: 700
 TTFWidth: 5
@@ -47202,6 +47202,7 @@ EndChar
 StartChar: uni0305
 Encoding: 773 773 418
 Width: 0
+GlyphClass: 4
 Flags: W
 HStem: 810 64<-520 0>
 LayerCount: 3
@@ -48520,6 +48521,7 @@ StartChar: uni0328
 Encoding: 808 808 437
 Width: 0
 VWidth: 959
+GlyphClass: 4
 Flags: W
 TeX: 117 0
 HStem: -220 56<-325.501 -256.071>
@@ -48678,6 +48680,7 @@ EndChar
 StartChar: uni0332
 Encoding: 818 818 444
 Width: 0
+GlyphClass: 4
 Flags: W
 HStem: -168 64<-520 0>
 LayerCount: 3
@@ -48691,6 +48694,7 @@ EndChar
 StartChar: uni0333
 Encoding: 819 819 445
 Width: 0
+GlyphClass: 4
 Flags: W
 HStem: -294 62<-520 0> -168 64<-520 0>
 LayerCount: 3
@@ -49719,6 +49723,7 @@ EndChar
 StartChar: uni035C
 Encoding: 860 860 454
 Width: 0
+GlyphClass: 4
 Flags: W
 HStem: -238 80<-121.595 121.595>
 LayerCount: 3
@@ -49732,6 +49737,7 @@ EndChar
 StartChar: uni035D
 Encoding: 861 861 455
 Width: 0
+GlyphClass: 4
 Flags: W
 HStem: 682 80<-121.595 121.595>
 LayerCount: 3
@@ -49745,6 +49751,7 @@ EndChar
 StartChar: uni0361
 Encoding: 865 865 456
 Width: 0
+GlyphClass: 4
 Flags: W
 HStem: 740 80<-121.595 121.595>
 LayerCount: 3
@@ -195604,6 +195611,9 @@ PUSHB_2
  0
 WCVTP
 EndTTInstrs
+AnchorPoint: "TopMark" -262 692 basemark 0
+AnchorPoint: "TopMark" -262 508 mark 0
+AnchorPoint: "Top" -262 508 mark 0
 LayerCount: 3
 Fore
 SplineSet
