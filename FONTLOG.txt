@@ -46,6 +46,34 @@ lettertype of the early 20th century.
 
 ChangeLog
 ---------
+2026 December 26 (MihailJP) Version 4.000
+
+    * Set contextual accents for Cyrillic Extended-B glyphs
+
+    * Add historical Abkhazian letters in Cyrillic Extended-B
+
+    * Add Cyrillic double O and crossed O
+
+    * Add Pinyin toned Ü
+
+    * Add N with grave
+
+    * Add accent recomposition of Cyrillic letters
+
+    * Add ligature for Ukrainian її
+
+    * Add Marshallese form of letters with cedilla
+
+    * Revert redesign of U+04BB CYRILLIC SMALL LETTER SHHA and U+04CF CYRILLIC SMALL LETTER PALOCHKA
+
+    * Add H, K, and Z with descender (Uyghur Pinyin Yeziqi)
+
+    * Add Gha (historical Turkic Latin letter)
+
+    * Add U+030D COMBINING VERTICAL LINE ABOVE
+
+    * Add U+0358 COMBINING DOT ABOVE RIGHT
+
 2026 December 13 (MihailJP) Version 3.100
 
     * Add remaining glyphs in Cyrillic Supplement block
