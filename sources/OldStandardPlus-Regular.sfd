@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1300584531
-ModificationTime: 1798124876
+ModificationTime: 1798267118
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -257687,31 +257687,34 @@ StartChar: uni030D
 Encoding: 781 781 2100
 Width: 0
 VWidth: 959
-Flags: MW
-VStem: -282 40<508 684>
+Flags: W
+HStem: 508 192<-274 -250>
+VStem: -296 68<510.078 697.819>
 TtInstrs:
 SVTCA[y-axis]
 PUSHB_3
- 0
+ 2
  5
  0
 CALL
 PUSHB_1
- 3
+ 7
 MDRP[min,rnd,black]
 SVTCA[x-axis]
 PUSHB_1
- 4
+ 10
 MDAP[rnd]
 PUSHB_1
- 3
+ 0
 MDRP[rp0,rnd,white]
-PUSHB_1
- 2
-MDRP[min,rnd,black]
-PUSHB_1
- 2
-MDRP[min,rnd,black]
+PUSHB_2
+ 3
+ 12
+MIRP[rp0,min,rnd,black]
+PUSHB_2
+ 3
+ 12
+MIRP[rp0,min,rnd,black]
 SVTCA[y-axis]
 IUP[y]
 IUP[x]
@@ -257722,19 +257725,25 @@ AnchorPoint: "TopMark" -262 724 basemark 0
 LayerCount: 3
 Fore
 SplineSet
--282 684 m 25
- -242 684 l 25
- -242 508 l 1
- -282 508 l 1
- -282 684 l 25
+-296 658 m 0
+ -296 687 -281 700 -262 700 c 0
+ -243 700 -228 687 -228 658 c 0
+ -228 654 -229 647 -230 641 c 10
+ -250 508 l 25
+ -274 508 l 25
+ -294 641 l 18
+ -295 647 -296 654 -296 658 c 0
 EndSplineSet
 Layer: 2
 SplineSet
--282 684 m 25,0,-1
- -242 684 l 1,1,-1
- -242 508 l 1,2,-1
- -282 508 l 1,3,-1
- -282 684 l 25,0,-1
+-296 658 m 0,0,1
+ -296 700 -296 700 -262 700 c 128,-1,2
+ -228 700 -228 700 -228 658 c 0,3,4
+ -228 653 -228 653 -230 641 c 2,5,-1
+ -250 508 l 1,6,-1
+ -274 508 l 1,7,-1
+ -294 641 l 2,8,9
+ -296 653 -296 653 -296 658 c 0,0,1
 EndSplineSet
 Substitution2: "Cyrillic Capital Accents-1" uni030D.cap
 Substitution2: "Capital Accents-1" uni030D.cap
@@ -257744,28 +257753,46 @@ StartChar: uni030D.cap
 Encoding: 65680 -1 2101
 Width: 0
 VWidth: 959
-Flags: MW
-VStem: -282 40<762 938>
+Flags: W
+HStem: 762 176<-274 -250>
+VStem: -296 68<763.906 935.984> -274 24<762 804.7>
 TtInstrs:
 SVTCA[y-axis]
 PUSHB_1
- 3
+ 7
 MDAP[rnd]
 PUSHB_1
- 0
+ 2
 MDRP[min,rnd,black]
 SVTCA[x-axis]
 PUSHB_1
- 4
+ 10
 MDAP[rnd]
 PUSHB_1
- 3
+ 0
 MDRP[rp0,rnd,white]
+PUSHB_2
+ 3
+ 12
+MIRP[rp0,min,rnd,black]
+PUSHB_2
+ 3
+ 12
+MIRP[rp0,min,rnd,black]
+PUSHB_4
+ 6
+ 3
+ 0
+ 8
+CALL
 PUSHB_1
- 2
+ 7
 MDRP[min,rnd,black]
 PUSHB_1
- 2
+ 7
+MDAP[rnd]
+PUSHB_1
+ 6
 MDRP[min,rnd,black]
 SVTCA[y-axis]
 IUP[y]
@@ -257777,19 +257804,25 @@ AnchorPoint: "TopMark" -262 964 basemark 0
 LayerCount: 3
 Fore
 SplineSet
--282 938 m 25
- -242 938 l 25
- -242 762 l 1
- -282 762 l 1
- -282 938 l 25
+-296 899 m 0xc0
+ -296 926 -281 938 -262 938 c 0
+ -243 938 -228 926 -228 899 c 0xc0
+ -228 896 -229 890 -230 884 c 10
+ -250 762 l 25
+ -274 762 l 25xa0
+ -294 884 l 18
+ -295 890 -296 896 -296 899 c 0xc0
 EndSplineSet
 Layer: 2
 SplineSet
--282 938 m 25,0,-1
- -242 938 l 1,1,-1
- -242 762 l 1,2,-1
- -282 762 l 1,3,-1
- -282 938 l 25,0,-1
+-296 899 m 0,0,1
+ -296 938 -296 938 -262 938 c 128,-1,2
+ -228 938 -228 938 -228 899 c 0,3,4
+ -228 896 -228 896 -230 884 c 2,5,-1
+ -250 762 l 1,6,-1
+ -274 762 l 1,7,-1
+ -294 884 l 2,8,9
+ -296 896 -296 896 -296 899 c 0,0,1
 EndSplineSet
 EndChar
 

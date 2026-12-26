@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1300650174
-ModificationTime: 1798128070
+ModificationTime: 1798266699
 PfmFamily: 17
 TTFWeight: 700
 TTFWidth: 5
@@ -2035,7 +2035,7 @@ Grid
  340 -46 l 1049
 EndSplineSet
 AnchorClass2: "TopRight" "'mark' Positioning for Top-Right Accents" "Dotaccent" "'mark' Positioning for Dotaccent" "Enclosing" "'mark' Positioning for Enclosing Figures" "Top" "'mark' Positioning for Top Accents" "Bottom" "'mark' Positioning for Bottom Accents" "GreekTop" "'mark' Positioning for Greek Accents" "GreekTopSunken" "'mark' Lower Positioning for Greek Accents" "GreekCap" "'mark' Positioning for Greek Capital Accents" "TopMark" "'mkmk' Standard Mark to Mark Positioning" "GreekTopMark" "'mkmk' Greek Mark to Mark Positioning" "GreekTopMarkSunken" "'mkmk' Greek Lower Mark to Mark Positioning"
-BeginChars: 65680 2023
+BeginChars: 65681 2023
 
 StartChar: space
 Encoding: 32 32 0
@@ -238612,31 +238612,65 @@ StartChar: uni030D
 Encoding: 781 781 2020
 Width: 0
 VWidth: 959
-Flags: MW
-VStem: -294 64<508 712>
+Flags: W
+HStem: 508 204<-284 -240>
+VStem: -310 96<531.156 705.863> -284 44<508 546>
 TtInstrs:
 SVTCA[y-axis]
 PUSHB_3
- 0
+ 3
  5
  0
 CALL
 PUSHB_1
- 3
+ 9
 MDRP[min,rnd,black]
 SVTCA[x-axis]
 PUSHB_1
- 4
+ 12
 MDAP[rnd]
 PUSHB_1
- 3
+ 0
 MDRP[rp0,rnd,white]
+PUSHB_2
+ 5
+ 14
+MIRP[rp0,min,rnd,black]
+PUSHB_2
+ 5
+ 14
+MIRP[rp0,min,rnd,black]
+PUSHB_4
+ 8
+ 5
+ 0
+ 8
+CALL
+PUSHB_2
+ 9
+ 12
+MIRP[rp0,min,rnd,black]
+PUSHB_1
+ 9
+MDAP[rnd]
+PUSHB_2
+ 8
+ 12
+MIRP[rp0,min,rnd,black]
+PUSHB_2
+ 9
+ 0
+SRP1
+SRP2
 PUSHB_1
  2
-MDRP[min,rnd,black]
+IP
 PUSHB_1
- 2
-MDRP[min,rnd,black]
+ 8
+SRP1
+PUSHB_1
+ 3
+IP
 SVTCA[y-axis]
 IUP[y]
 IUP[x]
@@ -238647,19 +238681,27 @@ AnchorPoint: "TopMark" -262 724 basemark 0
 LayerCount: 3
 Fore
 SplineSet
--294 712 m 25
- -230 712 l 25
- -230 508 l 1
- -294 508 l 1
- -294 712 l 25
+-310 664 m 0xc0
+ -310 694 -292 712 -262 712 c 0
+ -232 712 -214 694 -214 664 c 0xc0
+ -214 656 -218 628 -219 622 c 10
+ -240 508 l 25
+ -284 508 l 25xa0
+ -305 622 l 18
+ -306 628 -310 656 -310 664 c 0xc0
 EndSplineSet
 Layer: 2
 SplineSet
--294 712 m 25,0,-1
- -230 712 l 1,1,-1
- -230 508 l 1,2,-1
- -294 508 l 1,3,-1
- -294 712 l 25,0,-1
+-310 664 m 0,0,1
+ -310 686 -310 686 -297 699 c 128,-1,2
+ -284 712 -284 712 -262 712 c 128,-1,3
+ -240 712 -240 712 -227 699 c 128,-1,4
+ -214 686 -214 686 -214 664 c 0,5,6
+ -214 652 -214 652 -219 622 c 2,7,-1
+ -240 508 l 1,8,-1
+ -284 508 l 1,9,-1
+ -305 622 l 2,10,11
+ -310 652 -310 652 -310 664 c 0,0,1
 EndSplineSet
 Substitution2: "Cyrillic Capital Accents-1" uni030D.cap
 Substitution2: "Capital Accents-1" uni030D.cap
@@ -238669,29 +238711,63 @@ StartChar: uni030D.cap
 Encoding: 65680 -1 2021
 Width: 0
 VWidth: 959
-Flags: MW
-VStem: -294 64<762 948>
+Flags: W
+HStem: 762 186<-284 -240>
+VStem: -310 96<783.125 942.258> -284 44<762 796.667>
 TtInstrs:
 SVTCA[y-axis]
 PUSHB_1
- 3
+ 9
 MDAP[rnd]
 PUSHB_1
- 0
+ 3
 MDRP[min,rnd,black]
 SVTCA[x-axis]
 PUSHB_1
- 4
+ 12
 MDAP[rnd]
 PUSHB_1
- 3
+ 0
 MDRP[rp0,rnd,white]
+PUSHB_2
+ 5
+ 14
+MIRP[rp0,min,rnd,black]
+PUSHB_2
+ 5
+ 14
+MIRP[rp0,min,rnd,black]
+PUSHB_4
+ 8
+ 5
+ 0
+ 8
+CALL
+PUSHB_2
+ 9
+ 12
+MIRP[rp0,min,rnd,black]
+PUSHB_1
+ 9
+MDAP[rnd]
+PUSHB_2
+ 8
+ 12
+MIRP[rp0,min,rnd,black]
+PUSHB_2
+ 9
+ 0
+SRP1
+SRP2
 PUSHB_1
  2
-MDRP[min,rnd,black]
+IP
 PUSHB_1
- 2
-MDRP[min,rnd,black]
+ 8
+SRP1
+PUSHB_1
+ 3
+IP
 SVTCA[y-axis]
 IUP[y]
 IUP[x]
@@ -238702,19 +238778,27 @@ AnchorPoint: "TopMark" -262 964 basemark 0
 LayerCount: 3
 Fore
 SplineSet
--294 948 m 25
- -230 948 l 25
- -230 762 l 1
- -294 762 l 1
- -294 948 l 25
+-310 904 m 0xc0
+ -310 931 -292 948 -262 948 c 0
+ -232 948 -214 931 -214 904 c 0xc0
+ -214 896 -218 871 -219 866 c 10
+ -240 762 l 25
+ -284 762 l 25xa0
+ -305 866 l 18
+ -306 871 -310 896 -310 904 c 0xc0
 EndSplineSet
 Layer: 2
 SplineSet
--294 948 m 25,0,-1
- -230 948 l 1,1,-1
- -230 762 l 1,2,-1
- -294 762 l 1,3,-1
- -294 948 l 25,0,-1
+-310 904 m 0,0,1
+ -310 924 -310 924 -297 936 c 128,-1,2
+ -284 948 -284 948 -262 948 c 128,-1,3
+ -240 948 -240 948 -227 936 c 128,-1,4
+ -214 924 -214 924 -214 904 c 0,5,6
+ -214 891 -214 891 -219 866 c 2,7,-1
+ -240 762 l 1,8,-1
+ -284 762 l 1,9,-1
+ -305 866 l 2,10,11
+ -310 891 -310 891 -310 904 c 0,0,1
 EndSplineSet
 EndChar
 
