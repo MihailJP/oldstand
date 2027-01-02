@@ -22,7 +22,7 @@ OS2Version: 0
 OS2_WeightWidthSlopeOnly: 1
 OS2_UseTypoMetrics: 1
 CreationTime: 1300584531
-ModificationTime: 1798817170
+ModificationTime: 1798902336
 PfmFamily: 17
 TTFWeight: 400
 TTFWidth: 5
@@ -258245,11 +258245,13 @@ DStem2: 216 249 221 226 0.983353 0.181707<-49.1725 89.7416>
 AnchorPoint: "Bottom" 228 0 basechar 0
 LayerCount: 3
 Fore
-Refer: 2080 -1 N 1 0 0 1 490 0 2
 Refer: 65 97 N 1 0 0 1 0 0 2
+Refer: 418 772 N 1 0 0 1 490 92 2
+Refer: 422 776 N 1 0 0 1 490 -44 2
 Layer: 2
+Refer: 422 776 N 1 0 0 1 490 -44 2
+Refer: 418 772 N 1 0 0 1 490 92 2
 Refer: 65 97 N 1 0 0 1 0 0 2
-Refer: 2080 -1 N 1 0 0 1 490 0 2
 Colour: ffff
 EndChar
 
@@ -258413,11 +258415,13 @@ AnchorPoint: "Bottom" 248 0 basechar 0
 AnchorPoint: "TopRight" 468 444 basechar 0
 LayerCount: 3
 Fore
-Refer: 2080 -1 N 1 0 0 1 510 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Refer: 418 772 N 1 0 0 1 510 92 2
+Refer: 422 776 N 1 0 0 1 510 -44 2
 Layer: 2
+Refer: 422 776 N 1 0 0 1 510 -44 2
+Refer: 418 772 N 1 0 0 1 510 92 2
 Refer: 79 111 N 1 0 0 1 0 0 2
-Refer: 2080 -1 N 1 0 0 1 510 0 2
 Colour: ffff
 EndChar
 
@@ -258485,11 +258489,13 @@ AnchorPoint: "Bottom" 248 0 basechar 0
 AnchorPoint: "TopRight" 468 444 basechar 0
 LayerCount: 3
 Fore
-Refer: 2125 -1 N 1 0 0 1 510 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Refer: 421 775 N 1 0 0 1 510 -40 2
+Refer: 418 772 N 1 0 0 1 510 96 2
 Layer: 2
+Refer: 418 772 N 1 0 0 1 510 96 2
+Refer: 421 775 N 1 0 0 1 510 -40 2
 Refer: 79 111 N 1 0 0 1 0 0 2
-Refer: 2125 -1 N 1 0 0 1 510 0 2
 Colour: ffff
 EndChar
 
@@ -258521,11 +258527,13 @@ AnchorPoint: "Bottom" 248 0 basechar 0
 AnchorPoint: "TopRight" 468 444 basechar 0
 LayerCount: 3
 Fore
+Refer: 417 771 N 1 0 0 1 510 -38 2
+Refer: 418 772 N 1 0 0 1 510 96 2
 Refer: 79 111 N 1 0 0 1 0 0 2
-Refer: 2126 -1 N 1 0 0 1 510 0 2
 Layer: 2
-Refer: 2126 -1 N 1 0 0 1 510 0 2
 Refer: 79 111 N 1 0 0 1 0 0 2
+Refer: 418 772 N 1 0 0 1 510 96 2
+Refer: 417 771 N 1 0 0 1 510 -38 2
 Colour: ffff
 EndChar
 
